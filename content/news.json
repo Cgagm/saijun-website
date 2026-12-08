@@ -1,0 +1,516 @@
+{
+  "updated": "2026-12-04",
+  "items": [
+    {
+      "slug": "new-powder-tanker-offline",
+      "date": "2026-11-28",
+      "cover": "assets/img/news-1.jpg?v=2",
+      "category": {
+        "zh": "公司新闻",
+        "en": "Company News",
+        "ru": "Новости компании"
+      },
+      "title": {
+        "zh": "赛骏汽车新款粉粒物料运输车下线",
+        "en": "New bulk powder tanker model rolls off the line",
+        "ru": "Новая модель полуприцепа-цистерны сошла с конвейера"
+      },
+      "summary": {
+        "zh": "新款粉粒物料运输半挂车完成总装下线，罐体采用流化床结构，并提供面向中亚与俄罗斯的出口版本。",
+        "en": "The new bulk powder tanker semi-trailer rolls off the line with a fluidized-bed tank and an export version for Central Asia and Russia.",
+        "ru": "Новый полуприцеп-цистерна для сыпучих грузов сошёл с конвейера: псевдоожиженный слой и экспортная версия для Центральной Азии и России."
+      },
+      "body": {
+        "zh": [
+          "近日，赛骏汽车新款粉粒物料运输半挂车完成总装下线。该车型针对水泥、粉煤灰等散装物料运输工况开发，罐体采用流化床结构，卸料速度快、残余率低。",
+          "整车采用高强度钢罐体与轻量化车架，在保证强度的同时降低自重；配备双仓独立控制、压力安全阀与防误操作装置，满足长距离、高频次运输需求。",
+          "该车型同步提供出口版本，针对中亚与俄罗斯市场优化低温启动、管路保温与加强型悬架，可按客户工况选装轴数与容积。"
+        ],
+        "en": [
+          "A new bulk powder tanker semi-trailer has rolled off the assembly line at Saijun. Developed for cement, fly ash and other bulk materials, the tank uses a fluidized-bed design for fast discharge and low residue.",
+          "The tank is built from high-strength steel on a lightweight chassis, cutting tare weight without compromising strength. Dual-compartment control, a pressure relief valve and mis-operation protection meet the demands of long-haul, high-frequency operation.",
+          "An export version is also available, with cold-start optimization, insulated lines and reinforced suspension for Central Asia and Russia. Axle count and capacity can be specified for each application."
+        ],
+        "ru": [
+          "Новый полуприцеп-цистерна для сыпучих грузов сошёл с конвейера Saijun. Модель создана для перевозки цемента, золы и других сыпучих материалов; цистерна с псевдоожиженным слоем обеспечивает быструю разгрузку и минимальный остаток.",
+          "Цистерна из высокопрочной стали установлена на облегчённую раму: масса снижена без потери прочности. Двухсекционное управление, предохранительный клапан и защита от ошибочных действий рассчитаны на дальние и частые рейсы.",
+          "Доступна экспортная версия для Центральной Азии и России: оптимизированный холодный пуск, утеплённые трубопроводы и усиленная подвеска. Число осей и объём подбираются под условия эксплуатации."
+        ]
+      }
+    },
+    {
+      "slug": "quality-system-audit-2026",
+      "date": "2026-11-16",
+      "cover": "assets/img/hero-plant.jpg",
+      "category": {
+        "zh": "公司新闻",
+        "en": "Company News",
+        "ru": "Новости компании"
+      },
+      "title": {
+        "zh": "公司通过质量管理体系认证复审",
+        "en": "Company passes quality management system re-certification audit",
+        "ru": "Компания прошла повторную сертификацию системы менеджмента качества"
+      },
+      "summary": {
+        "zh": "公司通过质量管理体系认证复审，设计、制造、检验与售后全流程获审核组认可。",
+        "en": "Saijun passes the quality management system re-certification audit covering design, manufacturing, inspection and after-sales.",
+        "ru": "Saijun прошла повторную сертификацию СМК: проектирование, производство, контроль и сервис подтверждены аудитом."
+      },
+      "body": {
+        "zh": [
+          "近日，赛骏汽车顺利通过质量管理体系认证复审。审核组依据体系标准，对公司设计开发、采购与来料检验、焊接与涂装过程控制、整车出厂检验以及售后服务等环节进行了全流程核查。",
+          "审核结果显示，公司质量管理体系运行有效，过程控制文件完整，关键工序参数可追溯，整车检验记录齐全，未发现重大不符合项。",
+          "公司将以此次复审为契机，持续优化工艺标准与供应商管理，把质量要求落实到每一台车的制造过程中。"
+        ],
+        "en": [
+          "Saijun has passed the re-certification audit of its quality management system. The audit team reviewed the full process, including design and development, purchasing and incoming inspection, welding and coating control, end-of-line inspection and after-sales service.",
+          "The results confirmed that the system runs effectively: process documents are complete, key process parameters are traceable and vehicle inspection records are in order, with no major non-conformities.",
+          "Saijun will use the audit as an opportunity to further improve process standards and supplier management, applying quality requirements to every vehicle built."
+        ],
+        "ru": [
+          "Saijun успешно прошла повторную сертификацию системы менеджмента качества. Аудиторы проверили весь процесс: проектирование, закупки и входной контроль, сварку и окраску, приёмку готовой техники и послепродажный сервис.",
+          "Результаты подтвердили эффективность системы: документы процессов полны, параметры ключевых операций прослеживаются, записи контроля техники в порядке, существенных несоответствий не выявлено.",
+          "Компания использует аудит как возможность для дальнейшего совершенствования стандартов и работы с поставщиками — требования к качеству применяются к каждому изделию."
+        ]
+      }
+    },
+    {
+      "slug": "container-trailers-delivered",
+      "date": "2026-10-30",
+      "cover": "assets/img/news-2.jpg",
+      "category": {
+        "zh": "交付动态",
+        "en": "Deliveries",
+        "ru": "Поставки"
+      },
+      "title": {
+        "zh": "集装箱半挂车批量交付客户",
+        "en": "Batch of container semi-trailers delivered",
+        "ru": "Поставлена партия контейнерных полуприцепов"
+      },
+      "summary": {
+        "zh": "40 英尺三轴骨架式集装箱半挂车完成出厂检验并交付客户，可即提即用。",
+        "en": "40 ft tri-axle skeleton container semi-trailers pass inspection and are delivered, ready for service.",
+        "ru": "40-футовые трёхосные контейнерные полуприцепы прошли приёмку и переданы заказчику."
+      },
+      "body": {
+        "zh": [
+          "近日，一批集装箱运输半挂车在赛骏完成整车出厂检验并交付客户，将投入国内干线集装箱运输。",
+          "该批车型为 40 英尺三轴骨架式半挂车，针对客户线路对车架结构、制动系统与轮胎配置进行了优化，兼顾载重能力与运营成本。",
+          "交付前，车辆逐台完成淋雨密封、制动性能与灯光电路检测，并随车提供合格证与技术资料，客户可即提即用。"
+        ],
+        "en": [
+          "A batch of container semi-trailers has completed end-of-line inspection at Saijun and been delivered to the customer for domestic trunk-line container transport.",
+          "The units are 40 ft tri-axle skeleton semi-trailers, with frame structure, braking system and tyre specification optimized for the customer's routes — balancing payload and operating cost.",
+          "Before delivery, every unit passed rain-sealing, braking and lighting checks, with certificates and technical documents supplied so the fleet can go straight into service."
+        ],
+        "ru": [
+          "Партия контейнерных полуприцепов прошла приёмку на заводе Saijun и передана заказчику для магистральных контейнерных перевозок.",
+          "Это 40-футовые трёхосные полуприцепы-шасси; конструкция рамы, тормозная система и шины оптимизированы под маршруты клиента — баланс грузоподъёмности и стоимости эксплуатации.",
+          "Перед поставкой каждый полуприцеп прошёл проверку герметичности, тормозов и освещения; сертификаты и техническая документация переданы — техника готова к работе."
+        ]
+      }
+    },
+    {
+      "slug": "overseas-delegation-visit",
+      "date": "2026-10-12",
+      "cover": "assets/img/tech-welding.jpg",
+      "category": {
+        "zh": "海外业务",
+        "en": "Overseas",
+        "ru": "Экспорт"
+      },
+      "title": {
+        "zh": "海外客户代表团到厂考察验收",
+        "en": "Overseas customer delegation visits the plant",
+        "ru": "Зарубежная делегация посетила завод"
+      },
+      "summary": {
+        "zh": "中亚客户代表团到厂考察验收出口车型，并确认后续批次合作计划。",
+        "en": "A Central Asian delegation inspected and accepted export models and confirmed follow-up batches.",
+        "ru": "Делегация из Центральной Азии осмотрела и приняла экспортные модели и подтвердила следующие поставки."
+      },
+      "body": {
+        "zh": [
+          "近日，来自中亚地区的海外客户代表团到访赛骏汽车，对订购的出口车型进行现场考察与验收。",
+          "代表团参观了下料、焊接、涂装与总装车间，了解车架制造、电泳涂装与整车检测流程，并对样车进行了静态检查与路试。",
+          "双方还就出口车型的配置细节、交付周期与售后备件供应进行了交流，并确认了后续批次的合作计划。"
+        ],
+        "en": [
+          "An overseas customer delegation from Central Asia visited Saijun to inspect and accept the export models on order.",
+          "The delegation toured the cutting, welding, coating and assembly workshops, reviewed frame manufacturing, e-coating and end-of-line inspection, and carried out static checks and a road test on a sample vehicle.",
+          "Both sides also discussed configuration details, delivery schedules and spare-parts supply, and confirmed plans for follow-up batches."
+        ],
+        "ru": [
+          "Делегация заказчиков из Центральной Азии посетила Saijun, чтобы осмотреть и принять экспортные модели по заказу.",
+          "Гости посетили цеха резки, сварки, окраски и сборки, ознакомились с производством рам, электрофорезом и приёмкой, а также провели статическую проверку и тест-драйв образца.",
+          "Стороны обсудили комплектацию экспортных моделей, сроки поставки и обеспечение запчастями, а также подтвердили планы следующих партий."
+        ]
+      }
+    },
+    {
+      "slug": "national-day-2026",
+      "date": "2026-09-30",
+      "cover": "assets/media/news/national-day-2026/01.jpg",
+      "images": [
+        "assets/media/news/national-day-2026/02.jpg",
+        "assets/media/news/national-day-2026/03.jpg",
+        "assets/media/news/national-day-2026/04.jpg",
+        "assets/media/news/national-day-2026/05.jpg",
+        "assets/media/news/national-day-2026/06.jpg",
+        "assets/media/news/national-day-2026/07.jpg",
+        "assets/media/news/national-day-2026/08.jpg",
+        "assets/media/news/national-day-2026/09.jpg",
+        "assets/media/news/national-day-2026/10.jpg",
+        "assets/media/news/national-day-2026/11.jpg",
+        "assets/media/news/national-day-2026/12.jpg",
+        "assets/media/news/national-day-2026/13.jpg"
+      ],
+      "category": {
+        "zh": "企业文化",
+        "en": "Corporate Culture",
+        "ru": "Корпоративная культура"
+      },
+      "title": {
+        "zh": "七十七载华章 赛骏匠心报国｜庆祝中华人民共和国成立77周年",
+        "en": "77 years of glory, built with craftsmanship: celebrating the 77th anniversary of the PRC",
+        "ru": "77 лет славы, созданных трудом: к 77-летию образования КНР"
+      },
+      "summary": {
+        "zh": "值此新中国成立77周年，赛骏全体员工向伟大祖国致敬，以匠心制造与实干担当，为制造强国贡献一份力量。",
+        "en": "On the 77th anniversary of New China, Saijun's team salutes the motherland and contributes to a strong manufacturing nation through craftsmanship and hard work.",
+        "ru": "К 77-летию Нового Китая коллектив Saijun поздравляет страну и вносит свой вклад в сильную промышленность трудом и мастерством."
+      },
+      "body": {
+        "zh": [
+          { "h": "礼赞祖国华诞" },
+          "金秋十月，锦绣山河。从1949到2026，新中国已走过七十七载峥嵘岁月。七十七年，是创造奇迹的七十七年，也是中华民族齐心协力、砥砺前行的七十七年。值此华诞，陕西赛骏专用车制造有限公司全体员工向伟大祖国致以最崇高的敬意！愿山河无恙，繁荣昌盛，国泰民安！",
+          { "h": "深耕制造，筑牢强国基石" },
+          "国家的繁荣，离不开坚实的装备制造工业作支撑。作为扎根铜川市王益区的高新技术企业、专精特新企业，陕西赛骏始终专注于专用车制造领域。从“千动力牌”半挂车到随车吊系列，我们紧握时代脉搏，累计斩获20余项专利。在新能源及轻量化专用车关键制造技术的研发道路上，赛骏人用一项项技术突破，为大国基建与物流运输提供坚实的装备保障。",
+          { "h": "品质为先，坚守匠心承诺" },
+          "每一辆驶出厂区的专用车，都是赛骏对“制造强国”的生动诠释。赛骏人将爱国情怀融入每一道焊缝、每一次检验。从设计图纸上的精准落笔，到总装车间的火花四溅，我们始终将产品品质视作生命线。力求以精益求精的工匠精神，打造出更安全、更高效的专用车产品，用硬核实力赢得客户信赖，回馈社会。",
+          { "h": "奋斗有我，同心共赴未来" },
+          "强国的宏大画卷，由无数平凡岗位上的奋斗者着墨。在赛骏的生产一线、研发中心、销售前沿与后勤保障各个阵地上，每一位员工都在以饱满的热情坚守本职。订单的高效交付、技术的攻坚克难，无不凝聚着赛骏人的汗水与智慧。我们与国家同频共振，在新征程上继续阔步前行。",
+          { "h": "共筑复兴梦想" },
+          "七十七载辉煌，是历史的回响，更是未来的号角。陕西赛骏专用车制造有限公司将继续秉持实业初心，以匠心铸重器，以实干写担当。让我们共同祝愿：伟大祖国繁荣富强！"
+        ],
+        "en": [
+          { "h": "Saluting the motherland" },
+          "Golden October, a land of splendour. From 1949 to 2026, New China has travelled 77 extraordinary years — 77 years of miracles, and of a nation moving forward together. On this anniversary, the entire team of Shaanxi Saijun Special Vehicle Manufacturing Co., Ltd. pays its highest respects to the motherland. May the land be safe, prosperous and the people at peace.",
+          { "h": "Deep roots in manufacturing" },
+          "A nation's prosperity rests on a solid equipment-manufacturing industry. Rooted in Wangyi district, Tongchuan, Saijun is a high-tech and specialised enterprise focused on special vehicles. From semi-trailers to truck-mounted cranes, we have kept pace with the times and accumulated more than 20 patents. In new-energy and lightweight vehicle technology, Saijun's breakthroughs support major infrastructure and logistics.",
+          { "h": "Quality first, craftsmanship as a promise" },
+          "Every vehicle leaving the plant is Saijun's answer to 'a strong manufacturing nation'. Patriotism is written into every weld and every inspection. From the first line on a drawing to the sparks on the assembly floor, quality is our lifeline. With meticulous craftsmanship we build safer, more efficient vehicles and earn customers' trust.",
+          { "h": "Working together for the future" },
+          "The grand picture of a strong nation is painted by people on ordinary posts. At Saijun — on the production line, in R&D, in sales and in support — every employee holds their ground with passion. Efficient delivery and technical breakthroughs carry the sweat and wisdom of our team. We move forward in step with the country.",
+          { "h": "Building the dream of renewal" },
+          "Seventy-seven years of glory are an echo of history and a call to the future. Saijun will stay true to industry, forging key equipment with craftsmanship and answering with action. Together, let us wish our great motherland prosperity and strength."
+        ],
+        "ru": [
+          { "h": "Приветствие Родине" },
+          "Золотой октябрь, прекрасные просторы. С 1949 по 2026 год Новый Китай прошёл 77 ярких лет — лет чудес и совместного движения вперёд. В этот юбилей коллектив Shaanxi Saijun Special Vehicle Manufacturing Co., Ltd. выражает Родине глубочайшее уважение. Мира, процветания и благополучия стране!",
+          { "h": "Глубокие корни в производстве" },
+          "Процветание страны опирается на сильную промышленность. Saijun, работающая в районе Ванъи города Тунчуань, — высокотехнологичное специализированное предприятие. От полуприцепов до кранов-манипуляторов мы идём в ногу со временем и получили более 20 патентов. Технологические решения Saijun поддерживают инфраструктуру и логистику.",
+          { "h": "Качество прежде всего" },
+          "Каждая машина, покидающая завод, — ответ Saijun на задачу «сильной промышленной державы». Патриотизм вложен в каждый шов и каждую проверку. От первой линии чертежа до искр в цехе сборки качество — наша главная ценность. Тщательная работа позволяет выпускать более безопасную и эффективную технику.",
+          { "h": "Вместе к будущему" },
+          "Большая картина сильной страны создаётся людьми на обычных рабочих местах. В Saijun — на производстве, в НИОКР, продажах и обеспечении — каждый сотрудник с энтузиазмом выполняет свою работу. Своевременные поставки и технические прорывы — это труд и знания нашей команды. Мы движемся вперёд вместе со страной.",
+          { "h": "Вместе строим мечту" },
+          "77 лет славы — это эхо истории и зов будущего. Saijun останется верна делу, создавая технику с мастерством и отвечая за результат делом. Пожелаем нашей великой Родине процветания и могущества!"
+        ]
+      }
+    },
+    {
+      "slug": "mid-autumn-2026",
+      "date": "2026-09-25",
+      "cover": "assets/media/news/mid-autumn-2026/01.jpg",
+      "images": [
+        "assets/media/news/mid-autumn-2026/02.jpg",
+        "assets/media/news/mid-autumn-2026/03.jpg",
+        "assets/media/news/mid-autumn-2026/04.jpg",
+        "assets/media/news/mid-autumn-2026/05.jpg",
+        "assets/media/news/mid-autumn-2026/06.jpg",
+        "assets/media/news/mid-autumn-2026/07.jpg"
+      ],
+      "category": {
+        "zh": "员工关怀",
+        "en": "Employee Care",
+        "ru": "Забота о сотрудниках"
+      },
+      "title": {
+        "zh": "月圆中秋 情系赛骏｜中秋福利发放活动",
+        "en": "Full moon, warm hearts: Mid-Autumn benefits for the Saijun team",
+        "ru": "Полная луна и тепло сердец: подарки коллективу Saijun к Празднику середины осени"
+      },
+      "summary": {
+        "zh": "中秋佳节，月圆人团圆。公司为全体员工发放中秋福利，送上节日祝福与诚挚问候。",
+        "en": "At Mid-Autumn, a time for reunion, Saijun distributed holiday gifts to all employees with warm wishes.",
+        "ru": "В Праздник середины осени Saijun вручила всем сотрудникам праздничные наборы и тёплые пожелания."
+      },
+      "body": {
+        "zh": [
+          "中秋佳节，月圆人团圆。为感谢全体员工的辛勤付出，传递公司关怀，陕西赛骏专用车制造有限公司为全体员工发放中秋福利，送上节日祝福与诚挚问候。",
+          { "h": "一、精心筹备，传递关怀" },
+          "公司提前筹备，将一份份中秋福利清点、分装、摆放到位，确保发放工作有序进行。每一份福利，都承载着公司对员工的贴心惦念。",
+          { "h": "二、有序发放，暖意融融" },
+          "发放现场，各部门依次领取，秩序井然。工作人员认真核对、逐一发放，将节日祝福送到每位员工手中。现场气氛温馨，笑语不断。",
+          { "h": "三、笑颜共享，感恩同行" },
+          "员工们手捧福利，笑容洋溢。大家纷纷表示，这份节日关怀让人倍感温暖，今后将继续立足岗位、尽职尽责，与公司同心同行。",
+          "月圆中秋，情系赛骏。一份福利，一份心意，一份祝福。愿全体赛骏人中秋快乐、阖家幸福、身体健康、万事如意！"
+        ],
+        "en": [
+          "At Mid-Autumn, when the full moon speaks of reunion, Shaanxi Saijun Special Vehicle Manufacturing Co., Ltd. prepared holiday benefits for all employees to thank them for their hard work and to pass on the company's care, together with sincere festive greetings.",
+          { "h": "1. Careful preparation" },
+          "The company prepared in advance, counting, packing and arranging each gift so that distribution could run smoothly. Every package carries the company's thoughtfulness for its people.",
+          { "h": "2. Orderly distribution" },
+          "Departments collected their gifts in turn, in good order. Staff checked and handed out each package, bringing festive wishes to every employee. The atmosphere was warm and full of laughter.",
+          { "h": "3. Smiles and gratitude" },
+          "Holding their gifts, employees smiled broadly. They said the festive care felt truly warm and that they would keep doing their best at work and move forward together with the company.",
+          "Full moon, warm hearts at Saijun. One gift, one thought, one blessing. Happy Mid-Autumn to every member of the Saijun family — happiness at home, good health and all the best."
+        ],
+        "ru": [
+          "В Праздник середины осени, когда полная луна говорит о встрече близких, Shaanxi Saijun Special Vehicle Manufacturing Co., Ltd. подготовила праздничные наборы для всех сотрудников — в благодарность за труд и в знак заботы компании.",
+          { "h": "1. Тщательная подготовка" },
+          "Компания заранее подготовила подарки: всё было пересчитано, упаковано и разложено, чтобы выдача прошла организованно. Каждый набор — знак внимания к людям.",
+          { "h": "2. Организованная выдача" },
+          "Подразделения получали подарки по очереди, порядок был образцовым. Сотрудники сверяли и вручали наборы, передавая каждому праздничные пожелания. Атмосфера была тёплой и радостной.",
+          { "h": "3. Улыбки и благодарность" },
+          "Держа подарки, сотрудники улыбались. Они отметили, что такая забота особенно трогательна, и пообещали и дальше добросовестно работать вместе с компанией.",
+          "Полная луна, тепло сердец в Saijun. Один набор, одно пожелание, одно тепло. Счастливого Праздника середины осени всем сотрудникам Saijun — счастья в семье, здоровья и благополучия!"
+        ]
+      }
+    },
+    {
+      "slug": "q3-supplies-2026",
+      "date": "2026-09-18",
+      "cover": "assets/media/news/q3-supplies-2026/01.jpg",
+      "images": [
+        "assets/media/news/q3-supplies-2026/02.jpg",
+        "assets/media/news/q3-supplies-2026/03.jpg",
+        "assets/media/news/q3-supplies-2026/04.jpg",
+        "assets/media/news/q3-supplies-2026/05.jpg",
+        "assets/media/news/q3-supplies-2026/06.jpg",
+        "assets/media/news/q3-supplies-2026/07.jpg",
+        "assets/media/news/q3-supplies-2026/08.jpg"
+      ],
+      "category": {
+        "zh": "员工关怀",
+        "en": "Employee Care",
+        "ru": "Забота о сотрудниках"
+      },
+      "title": {
+        "zh": "秋日送温情｜记三季度女性员工生活用品发放",
+        "en": "Autumn warmth: Q3 daily necessities for our female employees",
+        "ru": "Осеннее тепло: наборы для сотрудниц по итогам III квартала"
+      },
+      "summary": {
+        "zh": "秋意渐浓，关怀常伴。公司为女性员工发放三季度生活用品，把贴心关怀送到岗位上。",
+        "en": "As autumn deepens, care continues. Saijun distributed Q3 daily necessities to female employees, bringing thoughtfulness to every post.",
+        "ru": "Осень вступает в силу, а забота остаётся. Saijun выдала сотрудницам наборы III квартала, доставив внимание на каждое рабочее место."
+      },
+      "body": {
+        "zh": [
+          "秋意渐浓，关怀常伴。公司始终惦念每一位在岗位上默默付出的女性员工，特备下本季度生活用品，愿这份贴心之物，为您忙碌的日常添一份便利，减一份烦忧。季度轮转，这份专属问候如期而至，是公司对大家辛勤工作的感谢，也愿您在奔波之余，多一份从容与安心。",
+          { "h": "一、精心准备，心意满满" },
+          "洗衣液、香皂、抽纸、纸巾……工作人员将一份份物品摆放整齐，等待大家前来领取。每一份福利，都承载着公司对女性员工的贴心惦念。",
+          { "h": "二、有序发放，暖意融融" },
+          "发放现场，大家有序领取。工作人员将一份份福利递到员工手中，同事们帮忙搬运，现场气氛温馨融洽。领到福利的员工脸上洋溢着笑容，一句句“谢谢”“辛苦了”，让现场充满暖意。",
+          { "h": "三、真诚问候，温情相伴" },
+          "大家集体合影，留住今日。忙碌的工作间，这份专属问候带来了片刻轻松。大家聚在一起，留下一张合照，镜头里，是笑脸，也是归属。",
+          "季度轮转，关怀不变。愿这份薄物能在寻常日子里，给您带来实实在在的便利与心安。祝全体女性员工工作顺利、生活顺心！"
+        ],
+        "en": [
+          "As autumn deepens, care continues. Saijun always remembers the female employees who give quietly at their posts. This quarter's daily necessities are a small, thoughtful help for busy days. Season after season this greeting arrives on time — our thanks for your hard work, and a wish for calm and ease beyond the rush.",
+          { "h": "1. Prepared with care" },
+          "Laundry liquid, soap, tissues and paper towels — staff arranged each item neatly and waited for colleagues to collect them. Every package carries the company's thoughtfulness for its female employees.",
+          { "h": "2. Orderly distribution" },
+          "At the distribution point everyone collected in order. Staff handed out each package and colleagues helped carry them; the atmosphere was warm and friendly. Smiles and repeated 'thank you' and 'well done' filled the room.",
+          { "h": "3. A sincere greeting" },
+          "The team gathered for a group photo to mark the day. In the middle of busy work, this greeting brought a moment of ease — smiles in the frame, and a sense of belonging.",
+          "Seasons turn, care stays. May these everyday items bring real convenience and peace of mind. We wish all our female employees smooth work and happy lives."
+        ],
+        "ru": [
+          "Осень вступает в силу, а забота остаётся. Saijun помнит о сотрудницах, которые ежедневно трудятся на своих постах, и подготовила наборы на этот квартал — небольшое, но искреннее подспорье в делах. Из квартала в квартал это приветствие приходит вовремя: благодарность за труд и пожелание спокойствия.",
+          { "h": "1. Подготовлено с заботой" },
+          "Стиральный порошок, мыло, салфетки и бумажные полотенца — сотрудники аккуратно разложили всё и ждали коллег. Каждый набор — знак внимания компании к сотрудницам.",
+          { "h": "2. Организованная выдача" },
+          "На выдаче все получали наборы по очереди; сотрудники вручали подарки, коллеги помогали нести. Атмосфера была тёплой и дружелюбной, звучали улыбки и слова благодарности.",
+          { "h": "3. Искреннее приветствие" },
+          "Коллектив сделал общую фотографию в память о дне. В суете работы это приветствие подарило минуту лёгкости — улыбки в кадре и чувство причастности.",
+          "Кварталы сменяются, забота остаётся. Пусть эти вещи приносят реальное удобство и спокойствие. Желаем всем сотрудницам успехов в работе и уюта в жизни!"
+        ]
+      }
+    },
+    {
+      "slug": "charity-help-guazhuang",
+      "date": "2026-09-10",
+      "cover": "assets/media/news/charity-help-guazhuang/01.jpg",
+      "images": [
+        "assets/media/news/charity-help-guazhuang/02.jpg",
+        "assets/media/news/charity-help-guazhuang/03.jpg",
+        "assets/media/news/charity-help-guazhuang/04.jpg",
+        "assets/media/news/charity-help-guazhuang/05.jpg"
+      ],
+      "category": {
+        "zh": "公益动态",
+        "en": "Community",
+        "ru": "Социальные проекты"
+      },
+      "title": {
+        "zh": "锦旗映初心｜关庄镇墓坳村向陕西赛骏赠送锦旗",
+        "en": "A banner of gratitude: Mu'ao village thanks Saijun",
+        "ru": "Знамя признательности: деревня Муао поблагодарила Saijun"
+      },
+      "summary": {
+        "zh": "关庄镇墓坳村西瓜滞销，赛骏第一时间采购一车西瓜，既解农户燃眉之急，也作为员工夏季福利。村书记专程送来锦旗致谢。",
+        "en": "When watermelons went unsold in Mu'ao village, Saijun bought a full truckload — easing the farmers' burden and providing summer benefits for employees. The village secretary came in person to present a banner of thanks.",
+        "ru": "Когда в деревне Муао не удавалось продать арбузы, Saijun закупила целую машину — помогла фермерам и обеспечила летние льготы сотрудникам. Секретарь деревни лично вручил благодарственное знамя."
+      },
+      "body": {
+        "zh": [
+          "9月10日，关庄镇墓坳村书记专程来到陕西赛骏，将一面印有“助农解难伸援手 践行责任显担当”的锦旗，送到公司副总郑总手中。红底金字，熠熠生辉，背后是一段企村携手的暖心故事。",
+          { "h": "一、西瓜滞销，赛骏援手" },
+          "今年夏天，墓坳村西瓜喜获丰收，却因市场波动遭遇滞销。作为扎根铜川的本土企业，陕西赛骏第一时间伸出援手。8月1日，公司安排货车驶入瓜田，与村民一起过磅、装车，采购了满满一车西瓜，既解了农户燃眉之急，也作为员工夏季福利，让大家尝到了关庄的好瓜。",
+          { "h": "二、锦旗相赠，企村情深" },
+          "9月10日，村书记带着全村人的心意，将锦旗郑重交到郑总手中。书记说：“赛骏的这份情，我们全村人都记在心里。”郑总接过锦旗表示：“作为铜川的企业，能为乡亲们做点实事，是我们应该做的。今后村里有困难，赛骏还会继续出力。”",
+          { "h": "三、一面锦旗，一份责任" },
+          "从瓜田到车间，从助农到惠工，陕西赛骏用行动诠释了“爱无极限，赛骏相伴”的企业文化。一面锦旗，是一份认可，更是一份责任。未来，赛骏将继续扎根铜川、服务乡里，为地方发展和乡村振兴贡献更多力量。"
+        ],
+        "en": [
+          "On September 10, the secretary of Mu'ao village in Guanzhuang township visited Shaanxi Saijun and presented a banner reading 'Extending a hand to farmers, fulfilling responsibility with action' to deputy general manager Zheng. Red silk and golden characters — behind it is a warm story of village and enterprise working side by side.",
+          { "h": "1. A slow market, a helping hand" },
+          "This summer Mu'ao village had a bumper watermelon harvest, but market swings left the fruit unsold. As a local company rooted in Tongchuan, Saijun responded at once. On August 1 a truck was sent to the fields; staff weighed and loaded a full truckload with the villagers, easing the farmers' urgent problem and bringing Guanzhuang's sweet melons to employees as summer benefits.",
+          { "h": "2. A banner, a close bond" },
+          "On September 10 the village secretary, carrying the goodwill of the whole village, handed the banner to Mr. Zheng. 'The village will remember what Saijun has done for us,' he said. Receiving it, Mr. Zheng replied: 'As a Tongchuan company, doing something real for our neighbours is simply what we should do. Whenever the village needs help, Saijun will be there.'",
+          { "h": "3. One banner, one responsibility" },
+          "From melon fields to workshop, from helping farmers to caring for employees, Saijun lives its culture of 'boundless love, Saijun alongside'. A banner is recognition — and a responsibility. Saijun will keep serving Tongchuan and its villages, contributing to local development and rural revitalisation."
+        ],
+        "ru": [
+          "10 сентября секретарь деревни Муао (волость Гуаньчжуан) приехал в Shaanxi Saijun и вручил заместителю генерального директора господину Чжэну знамя с надписью «Протянули руку помощи фермерам, делом подтвердили ответственность». Красный шёлк и золотые иероглифы — за ними тёплая история сотрудничества села и предприятия.",
+          { "h": "1. Трудный рынок и помощь" },
+          "Летом в Муао собрали богатый урожай арбузов, но из-за колебаний рынка продать его не удавалось. Как местное предприятие Тунчуаня, Saijun сразу откликнулась. 1 августа грузовик выехал на поля: сотрудники вместе с крестьянами взвесили и загрузили полную машину, помогли фермерам и привезли сладкие арбузы сотрудникам как летний подарок.",
+          { "h": "2. Знамя и близость" },
+          "10 сентября секретарь деревни от имени всех жителей торжественно вручил знамя господину Чжэну. «Деревня запомнит доброту Saijun», — сказал он. Принимая знамя, господин Чжэн ответил: «Для предприятия Тунчуаня сделать что-то реальное для соседей — это наш долг. Если деревне понадобится помощь, Saijun её окажет».",
+          { "h": "3. Одно знамя — одна ответственность" },
+          "От арбузных полей до цеха, от помощи фермерам до заботы о сотрудниках — Saijun воплощает культуру «любовь без границ, Saijun рядом». Знамя — это и признание, и ответственность. Saijun продолжит служить Тунчуаню и окрестным сёлам, внося вклад в развитие региона и возрождение сельских территорий."
+        ]
+      }
+    },
+    {
+      "slug": "golden-autumn-education",
+      "date": "2026-09-05",
+      "cover": "assets/media/news/golden-autumn-education/01.jpg",
+      "category": {
+        "zh": "公益动态",
+        "en": "Community",
+        "ru": "Социальные проекты"
+      },
+      "title": {
+        "zh": "企地共建 筑梦起航｜陕西赛骏积极参与“金秋助学”爱心捐赠",
+        "en": "Building the region together: Saijun joins Golden Autumn education donation",
+        "ru": "Вместе с регионом, навстречу мечте: Saijun приняла участие в акции «Золотая осень»"
+      },
+      "summary": {
+        "zh": "赛骏参加南雷村“金秋助学”爱心捐赠仪式，为金榜题名的学子送上助学金，并寄语青年志存高远、心怀感恩、情系故土。",
+        "en": "Saijun joined the Golden Autumn education donation ceremony in Nanlei village, awarding grants to students entering university and encouraging them to aim high, stay grateful and remember their roots.",
+        "ru": "Saijun приняла участие в церемонии «Золотая осень» в деревне Наньлэй, вручила гранты поступившим в вузы и пожелала молодым людям стремиться к высоким целям, быть благодарными и помнить родные места."
+      },
+      "body": {
+        "zh": [
+          "金秋硕果满枝头，爱心助学暖人心。近日，一场温馨的“金秋助学”爱心捐赠仪式顺利举行。陕西赛骏专用车制造有限公司代表与经开区、南雷村相关领导及受助学子齐聚一堂，共同见证了这一充满希望的时刻。在捐赠仪式上，公司代表向金榜题名的各位同学表示最热烈的祝贺，并向长期以来关心支持赛骏发展的经开区、南雷村领导致以衷心的感谢。",
+          { "h": "饮水思源，扎根热土反哺地方" },
+          "陕西赛骏专用车制造有限公司自2019年成立以来，始终扎根王益经开区这片热土。作为工业和信息化部第321批新增车辆企业及准入企业，公司占地150亩、总投资6亿元，现已建成4座标准化厂房，并配备了罐式粉尘颗粒专用车、自备吊车、仓栏车、洒水清扫车、垃圾清运车等多条专业化生产线。多年来，凭借扎实的制造实力，公司先后荣获陕西省“高新技术企业”“专精特新”企业等多项荣誉，产品远销西北多省区。",
+          "企业的稳健发展，离不开地方的支持与周边乡亲的理解。南雷村紧邻王益经开区，是赛骏汽车的近邻，更是共同发展的伙伴。近年来，在经开区的关心指导下，园区企业发展蒸蒸日上，让越来越多的乡亲实现了“家门口就业”的愿望。正是这种互融互促的企地关系，让赛骏人深刻感受到回馈社会、反哺地方的责任与担当。",
+          { "h": "情系教育，殷殷嘱托寄语青年" },
+          "教育是国之大计、党之大计。南雷村的学子们通过勤奋努力在高考中脱颖而出，既是你们个人的荣耀，也是南雷村的骄傲。赛骏汽车此次捐赠的助学金虽不多，但承载着全体员工的真挚心意与对家乡子弟的殷切期望。",
+          "借此机会，公司代表向即将步入大学的同学们提出了三点期望：",
+          "一是要志存高远。珍惜来之不易的学习机会，树立远大理想，刻苦学习、增长才干，努力成为国家和社会的栋梁之材。",
+          "二是要心怀感恩。把社会的关爱转化为奋发学习的强大动力，以优异的成绩回报父母、回报家乡、回报社会。",
+          "三是要情系故土。无论将来走多远、飞多高，南雷村永远是你们的根。希望你们学成之后，不忘家乡、回报桑梓，为建设更加美好的王益贡献智慧和力量。",
+          { "h": "践行责任，公益之路永不止步" },
+          "陕西赛骏专用车公司将继续秉承“扎根王益、服务王益”的理念，在做大做强专用车制造主业的同时，积极履行社会责任，持续参与助学助教、扶弱济困等公益事业。公司愿与社会各界一道，共同营造崇文重教、乐善好施的良好风尚，并衷心祝愿南雷村的明天更加美好，祝各位学子学业有成、前程似锦。"
+        ],
+        "en": [
+          "Golden autumn brings fruit to every branch, and kindness warms every heart. A warm Golden Autumn education donation ceremony was held recently. Representatives of Shaanxi Saijun Special Vehicle Manufacturing Co., Ltd. gathered with leaders from the development zone and Nanlei village and with the supported students to witness a moment full of hope. At the ceremony the company congratulated every student who had been admitted to university and thanked the zone and village leaders for their long-standing support of Saijun.",
+          { "h": "Remembering the source, giving back to the land" },
+          "Since its founding in 2019, Saijun has been rooted in Wangyi Economic Development Zone. Approved in the 321st batch of new vehicle enterprises by the Ministry of Industry and Information Technology, the company covers 150 mu with a total investment of RMB 600 million. Four standardised workshops are in operation, with specialised lines for bulk powder tankers, truck-mounted cranes, stake trailers, sweepers and refuse trucks. With solid manufacturing strength, Saijun has earned Shaanxi 'High-Tech Enterprise' and 'Specialised and Innovative' titles, and its products are sold across northwest China.",
+          "Steady growth depends on local support and the understanding of neighbouring villagers. Nanlei village lies next to the zone and is both Saijun's neighbour and its partner in development. In recent years, guided by the zone, park enterprises have grown quickly, helping more villagers find work close to home. This close relationship reminds us of our responsibility to give back to society and to the place we come from.",
+          { "h": "Caring for education, encouraging the young" },
+          "Education is a matter of national importance. The students of Nanlei village earned their places in the college entrance examination through hard work — an honour for them and a pride for the village. The grants donated by Saijun are modest, but they carry the sincere wishes of all employees and high hopes for the village's young people.",
+          "The company representatives offered three hopes to the students about to enter university:",
+          "First, aim high. Cherish this hard-won opportunity, set ambitious goals, study diligently and build your abilities so that you can become pillars of the country and society.",
+          "Second, stay grateful. Turn the care of society into motivation, and repay your parents, your hometown and society with excellent results.",
+          "Third, remember your roots. However far you travel, Nanlei village will always be your home. We hope that after graduation you will not forget your hometown and will contribute your wisdom and strength to a better Wangyi.",
+          { "h": "Living up to our responsibilities" },
+          "Saijun will continue to uphold the idea of 'rooted in Wangyi, serving Wangyi'. While strengthening its core special-vehicle business, the company will actively fulfil its social responsibilities and keep supporting education, the vulnerable and community welfare. Together with all sectors of society, we hope to foster a culture that values learning and kindness, and we sincerely wish Nanlei village a better tomorrow and every student a bright future."
+        ],
+        "ru": [
+          "Золотая осень приносит плоды, а доброта согревает сердца. Недавно состоялась тёплая церемония благотворительной акции «Золотая осень». Представители Shaanxi Saijun Special Vehicle Manufacturing Co., Ltd. собрались вместе с руководителями зоны развития и деревни Наньлэй и со студентами, чтобы стать свидетелями момента, полного надежды. На церемонии компания поздравила всех поступивших в вузы и поблагодарила руководителей за многолетнюю поддержку Saijun.",
+          { "h": "Помня истоки, возвращать долг родной земле" },
+          "С момента основания в 2019 году Saijun работает в экономической зоне Ванъи. Компания вошла в 321-й список новых автомобильных предприятий Министерства промышленности и информатизации, занимает 150 му, общий объём инвестиций — 600 млн юаней. Построены четыре стандартных цеха с линиями для цистерн-сыпучевозов, кранов-манипуляторов, бортовых полуприцепов, подметальных и мусоровозных машин. Благодаря прочной производственной базе Saijun удостоена званий «Высокотехнологичное предприятие» и «Специализированное инновационное предприятие» провинции Шэньси, продукция поставляется в регионы северо-запада Китая.",
+          "Устойчивое развитие невозможно без поддержки региона и понимания соседей. Деревня Наньлэй расположена рядом с зоной Ванъи — это сосед Saijun и партнёр в развитии. В последние годы предприятия зоны успешно растут, и всё больше сельчан находят работу рядом с домом. Такие отношения напоминают нам об ответственности перед обществом и родным краем.",
+          { "h": "Забота об образовании" },
+          "Образование — дело государственной важности. Ученики Наньлэя своим трудом добились успеха на вступительных экзаменах: это честь для них и гордость для деревни. Гранты Saijun скромны, но в них искренние пожелания всех сотрудников и большие надежды на молодёжь родных мест.",
+          "Представители компании высказали три пожелания будущим студентам:",
+          "Первое — стремиться к высоким целям. Берегите возможность учиться, ставьте большие задачи, усердно учитесь и растите, чтобы стать опорой страны и общества.",
+          "Второе — быть благодарными. Превращайте заботу общества в мотивацию и отвечайте родителям, родному краю и обществу отличными результатами.",
+          "Третье — помнить родные места. Как бы далеко вы ни уехали, Наньлэй всегда ваш дом. Мы надеемся, что после учёбы вы не забудете родные места и внесёте свой вклад в лучший Ванъи.",
+          { "h": "Выполнять свою ответственность" },
+          "Saijun продолжит следовать принципу «работать в Ванъи и служить Ванъи». Развивая основное производство спецтехники, компания будет активно выполнять социальную ответственность и поддерживать образование, помощь нуждающимся и общественные проекты. Вместе со всеми мы хотим создавать культуру уважения к знаниям и доброты, искренне желаем деревне Наньлэй лучшего будущего, а студентам — успехов и светлого пути."
+        ]
+      }
+    },
+    {
+      "slug": "dragon-boat-2026",
+      "date": "2026-06-19",
+      "cover": "assets/media/news/dragon-boat-2026/03.jpg",
+      "images": [
+        "assets/media/news/dragon-boat-2026/04.jpg",
+        "assets/media/news/dragon-boat-2026/05.jpg",
+        "assets/media/news/dragon-boat-2026/06.jpg",
+        "assets/media/news/dragon-boat-2026-b/01.jpg",
+        "assets/media/news/dragon-boat-2026-b/03.jpg",
+        "assets/media/news/dragon-boat-2026-b/04.jpg"
+      ],
+      "category": {
+        "zh": "节日祝福",
+        "en": "Festive Greetings",
+        "ru": "Праздничные поздравления"
+      },
+      "title": {
+        "zh": "粽叶飘香 安康相伴｜陕西赛骏祝您端午安康",
+        "en": "Fragrant zongzi, warm wishes: Saijun wishes you a healthy Dragon Boat Festival",
+        "ru": "Аромат цзунцзы и добрые пожелания: Saijun поздравляет с Праздником драконьих лодок"
+      },
+      "summary": {
+        "zh": "端午临中夏，时清日复长。陕西赛骏向各级领导、新老客户、合作伙伴和全体员工致以节日问候。",
+        "en": "As the Dragon Boat Festival arrives in midsummer, Saijun sends festive greetings to leaders, customers, partners and all employees.",
+        "ru": "Праздник драконьих лодок приходит в середине лета — Saijun поздравляет руководителей, клиентов, партнёров и всех сотрудников."
+      },
+      "body": {
+        "zh": [
+          "端午临中夏，时清日复长。",
+          "龙舟竞渡，粽叶飘香。在这个承载着千年文化记忆的传统佳节里，陕西赛骏专用车制造有限公司向一直以来关心支持公司发展的各级领导、新老客户、合作伙伴，以及坚守在生产一线的全体员工，致以最诚挚的节日问候！",
+          { "h": "奋楫争先，共创未来" },
+          "当前，公司生产订单饱满，车间内机器轰鸣、焊花飞溅，全体员工正以饱满的热情投入生产，全力保障每一批产品的按时交付。粽叶包裹的是糯米，承载的是匠心；赛骏制造的不仅是车辆，更是对客户的郑重承诺。",
+          "愿您的生活如粽子般饱满充盈，事业如龙舟般劈波斩浪！"
+        ],
+        "en": [
+          "The Dragon Boat Festival arrives in midsummer, when days grow long and clear.",
+          "Dragon boats race and zongzi leaves fill the air with fragrance. In this traditional festival that carries a thousand years of memory, Shaanxi Saijun Special Vehicle Manufacturing Co., Ltd. sends its most sincere greetings to leaders at all levels, long-standing and new customers, partners, and every employee standing fast on the production line.",
+          { "h": "Pulling together for the future" },
+          "Orders are full at present. Machines hum and welding sparks fly in the workshops as the whole team works with passion to ensure every batch is delivered on time. Zongzi leaves wrap glutinous rice, and they carry craftsmanship; Saijun builds not only vehicles but a solemn promise to its customers.",
+          "May your life be as full as a zongzi, and your career cut through waves like a dragon boat!"
+        ],
+        "ru": [
+          "Праздник драконьих лодок приходит в середине лета, когда дни становятся длинными и ясными.",
+          "Гонки драконьих лодок, аромат цзунцзы. В этом традиционном празднике, хранящем память тысячелетий, Shaanxi Saijun Special Vehicle Manufacturing Co., Ltd. передаёт самые искренние поздравления руководителям всех уровней, постоянным и новым клиентам, партнёрам и всем сотрудникам, стоящим на производственной линии.",
+          { "h": "Вместе вперёд, к общему будущему" },
+          "Сейчас портфель заказов полон: в цехах гудят машины, летят искры сварки, весь коллектив с энтузиазмом работает, чтобы каждая партия была отгружена вовремя. Листья цзунцзы оборачивают клейкий рис и хранят мастерство; Saijun создаёт не только технику, но и серьёзное обещание клиентам.",
+          "Пусть жизнь будет полной, как цзунцзы, а дело — таким же стремительным, как драконья лодка!"
+        ]
+      }
+    }
+  ]
+}

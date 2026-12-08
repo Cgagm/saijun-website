@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-07",
+  "trailer": {
+    "main": [
+      { "id": "tr-container", "cover": "assets/img/vehicles/container-loaded.jpg", "subtitle": "Container Semi-trailer" },
+      { "id": "tr-dump", "cover": "assets/img/vehicles/dump-1.jpg", "subtitle": "Heavy Dump Semi-trailer" },
+      { "id": "tr-powder", "cover": "assets/img/vehicles/powder-tank-1.jpg", "subtitle": "Bulk Powder Tanker" },
+      { "id": "tr-stake", "cover": "assets/img/vehicles/stake-1.jpg", "subtitle": "Stake Semi-trailer" },
+      { "id": "tr-special", "cover": "assets/media/about/prod-crane.jpg", "subtitle": "Special Purpose Vehicles" }
+    ],
+    "export": [
+      { "id": "tr-dump", "cover": "assets/img/vehicles/dump-export-1.jpg", "subtitle": "侧翻 / 后翻 · Side / Rear Dump" },
+      { "id": "tr-lowbed", "cover": "assets/img/vehicles/lowbed-multi-2.jpg", "subtitle": "Low-bed Semi-trailer" },
+      {
+        "id": "tr-curtain",
+        "cover": "assets/img/vehicles/curtain-1.jpg",
+        "subtitle": "Curtain-side Semi-trailer",
+        "dims": "13750×2550×4000 mm · 7700 kg\n17500×2550×4000 mm · 8200 kg"
+      },
+      { "id": "tr-midaxle", "cover": "assets/img/vehicles/midaxle-2.jpg", "subtitle": "Centre-axle Trailer" },
+      { "id": "tr-highlowbed", "cover": "assets/img/vehicles/highlowbed-1.jpg", "subtitle": "6-Axle High-Low Bed Semi-trailer" }
+    ]
+  }
+}

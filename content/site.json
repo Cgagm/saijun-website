@@ -1,0 +1,158 @@
+{
+  "updated": "2026-12-07",
+  "hero": [
+    {
+      "image": "assets/img/hero-plant.jpg",
+      "link": "about.html",
+      "kicker": {
+        "zh": "SAIJUN MOTOR",
+        "en": "SAIJUN MOTOR",
+        "ru": "SAIJUN MOTOR",
+        "kk": "SAIJUN MOTOR",
+        "ky": "SAIJUN MOTOR",
+        "tg": "SAIJUN MOTOR",
+        "tk": "SAIJUN MOTOR",
+        "uz": "SAIJUN MOTOR"
+      },
+      "title": {
+        "zh": "赛骏汽车\n定制您的每一台挂车",
+        "en": "Custom-built\nfor Every Haul",
+        "ru": "Индивидуальные\nполуприцепы",
+        "kk": "Әр тасымалға\nарналған тіркеме",
+        "ky": "Ар бир ташууга\nылайыкталган чиркегич",
+        "tg": "Ярмязгири\nба фармоиш",
+        "tk": "Her ýol üçin\nýörite tirkeg",
+        "uz": "Har bir yo'l uchun\ntirkama"
+      },
+      "sub": {
+        "zh": "专注集装箱、粉粒物料、仓栅等各类半挂车的研发与制造，按需定制。",
+        "en": "Specialized in container, bulk powder and stake semi-trailers, engineered and built to your requirements.",
+        "ru": "Разработка и производство полуприцепов для контейнеров, сыпучих грузов и бортовых перевозок — по вашим требованиям.",
+        "kk": "Контейнер, сусымалы жүк және борттық жартылай тіркемелерді тапсырыс бойынша әзірлеп, шығарамыз.",
+        "ky": "Контейнер, сусымалуу жүк жана борттук жарым чиркегичтерди буйрутма боюнча иштеп чыгабыз.",
+        "tg": "Истеҳсоли ярмязгирҳо барои контейнер, борҳои пуфакӣ ва бортик — мувофиқи талаботи шумо.",
+        "tk": "Konteýner, poroşok ýük we bordýer ýarym tirkeglerini sargyt boýunça işläp öndürýäris.",
+        "uz": "Konteyner, kukunli yuk va bort tirkamalarini buyurtma asosida ishlab chiqaramiz."
+      },
+      "cta": {
+        "zh": "了解赛骏",
+        "en": "About Us",
+        "ru": "О компании",
+        "kk": "Компания туралы",
+        "ky": "Компания жөнүндө",
+        "tg": "Дар бораи ширкат",
+        "tk": "Kompaniýa barada",
+        "uz": "Kompaniya haqida"
+      }
+    },
+    {
+      "image": "assets/img/hero-2.jpg",
+      "link": "products.html",
+      "kicker": {
+        "zh": "WIN-WIN COOPERATION",
+        "en": "WIN-WIN COOPERATION",
+        "ru": "ВЗАИМОВЫГОДНОЕ СОТРУДНИЧЕСТВО",
+        "kk": "ӨЗАРА ТИІМДІ ЫНТЫМАҚТАСТЫҚ",
+        "ky": "ӨЗ АРА ТИРИМДҮҮ КЫЗМАТТАШТЫК",
+        "tg": "ҲАМКОРИИ СУДМАНД",
+        "tk": "ÖZARA PEÝDALY HYŽMATDAŞLYK",
+        "uz": "OZARO MANFAATLI HAMKORLIK"
+      },
+      "title": {
+        "zh": "共同发展\n合作共赢",
+        "en": "Growing Together\nThrough Partnership",
+        "ru": "Растём вместе\nс партнёрами",
+        "kk": "Бірге дамып,\nбірге жеңеміз",
+        "ky": "Чогуу өнүгүп,\nчогуу ийгиликке",
+        "tg": "Якҷоя рушд,\nякҷоя муваффақият",
+        "tk": "Bile ösüp,\nbile üstün çykýarys",
+        "uz": "Birga rivojlanib,\nbirga yutamiz"
+      },
+      "sub": {
+        "zh": "从方案设计到整车交付，与合作伙伴共建高效运输体系。",
+        "en": "From design to delivery, we build efficient transport solutions with our partners.",
+        "ru": "От проекта до поставки — вместе с партнёрами создаём эффективные транспортные решения.",
+        "kk": "Жобалаудан жеткізуге дейін серіктестермен тиімді тасымал шешімдерін құрамыз.",
+        "ky": "Долбоордон жеткирүүгө чейин өнөктөштөр менен эффективдүү ташуу чечимдерин түзөбүз.",
+        "tg": "Аз лоиҳа то расонидан ҳамроҳи шарикон ҳалли самараноки нақлиётро месозем.",
+        "tk": "Taslamadan eltip bermäge çenli hyzmatdaşlar bilen netijeli ulag çözgütlerini döredýäris.",
+        "uz": "Loyihadan yetkazib berishgacha hamkorlar bilan samarali transport yechimlarini yaratamiz."
+      },
+      "cta": {
+        "zh": "更多车型",
+        "en": "More Models",
+        "ru": "Больше моделей",
+        "kk": "Көбірек модельдер",
+        "ky": "Көбүрөөк моделдер",
+        "tg": "Моделҳои бештар",
+        "tk": "Has köp modeller",
+        "uz": "Ko'proq modellar"
+      }
+    },
+    {
+      "image": "assets/img/hero-3.jpg",
+      "link": "#experience",
+      "kicker": {
+        "zh": "INTELLIGENT MANUFACTURING",
+        "en": "INTELLIGENT MANUFACTURING",
+        "ru": "УМНОЕ ПРОИЗВОДСТВО",
+        "kk": "АҚЫЛДЫ ӨНДІРІС",
+        "ky": "АКЫЛДУУ ӨНДҮРҮШ",
+        "tg": "ИСТЕҲСОЛИ ЗИРАКОНА",
+        "tk": "AKYLLY ÖNÜMÇILIK",
+        "uz": "AQLLI ISHLAB CHIQARISH"
+      },
+      "title": {
+        "zh": "赛骏智造\n承载未来",
+        "en": "Built to Carry\nthe Future",
+        "ru": "Сделано, чтобы\nвезти будущее",
+        "kk": "Болашақты\nкөтеретін техника",
+        "ky": "Келечекти\nкөтөргөн техника",
+        "tg": "Ояндаро\nмебардорем",
+        "tk": "Geljeği\ngöterýän tehnika",
+        "uz": "Kelajakni\nkotargan texnika"
+      },
+      "sub": {
+        "zh": "标准化工艺与全流程质检，让每一台挂车可靠耐用。",
+        "en": "Standardized processes and full quality control make every trailer reliable and durable.",
+        "ru": "Стандартизированные процессы и полный контроль качества — каждый полуприцеп надёжен и долговечен.",
+        "kk": "Стандартты технология мен толық сапа бақылауы әр тіркемені сенімді етеді.",
+        "ky": "Стандарттык технология жана толук сапат көзөмөлү ар бир чиркегичти ишенимдүү кылат.",
+        "tg": "Технологияи стандартӣ ва назорати пурраи сифат ҳар ярмязгирро боэътимод месозад.",
+        "tk": "Standart tehnologiýa we doly hilli gözegçilik her tirkegi ygtybarly edýär.",
+        "uz": "Standart texnologiya va to'liq sifat nazorati har bir tirkamani ishonchli qiladi."
+      },
+      "cta": {
+        "zh": "沉浸式体验",
+        "en": "Immersive Experience",
+        "ru": "Погружение в продукт",
+        "kk": "Иммерсивті тәжірибе",
+        "ky": "Иммерсивдик тажрыйба",
+        "tg": "Таҷрибаи ғарқшуда",
+        "tk": "Immersiv tejribe",
+        "uz": "Immersiv tajriba"
+      }
+    }
+  ],
+  "contact": {
+    "tel": "18992982500",
+    "wechat": "18992982500",
+    "whatsapp": "+86 178 6869 6220",
+    "whatsappHref": "https://wa.me/8617868696220",
+    "address": {
+      "zh": "陕西省铜川市王益区王家河工业园区",
+      "en": "Wangjiahe Industrial Park, Wangyi District, Tongchuan, Shaanxi, China",
+      "ru": "Промпарк Ванцзяхэ, район Ванъи, Тунчуань, Шэньси, Китай"
+    },
+    "hours": {
+      "zh": "周一至周六 08:00–18:00",
+      "en": "Mon–Sat 08:00–18:00",
+      "ru": "Пн–Сб 08:00–18:00"
+    },
+    "footerAddress": {
+      "zh": "陕西省 · 赛骏专用车制造基地",
+      "en": "Saijun Special Vehicle Manufacturing Base, Shaanxi, China",
+      "ru": "Производственная база Saijun, провинция Шэньси, Китай"
+    }
+  }
+}

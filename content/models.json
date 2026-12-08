@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-03",
+  "categories": {
+    "cat1": {
+      "name": { "zh": "半挂车", "en": "Semi-Trailer", "ru": "Полуприцеп" },
+      "desc": {
+        "zh": "集装箱、仓栅、粉粒物料、低平板等全系半挂车，模块化设计平台支持尺寸、轴数与悬架的按需定制。",
+        "en": "Container, stake, bulk powder and low-bed semi-trailers. The modular platform supports custom dimensions, axle counts and suspensions.",
+        "ru": "Контейнерные, бортовые, сыпучие и низкорамные полуприцепы. Модульная платформа позволяет заказать размеры, число осей и подвеску."
+      },
+      "specs": [
+        { "v": { "zh": "20–45", "en": "20–45", "ru": "20–45" }, "u": { "zh": "ft", "en": "ft", "ru": "ft" }, "l": { "zh": "箱型可选", "en": "Box sizes", "ru": "Типы кузова" } },
+        { "v": { "zh": "2/3", "en": "2/3", "ru": "2/3" }, "u": { "zh": "轴", "en": "axles", "ru": "оси" }, "l": { "zh": "轴数配置", "en": "Axle configs", "ru": "Конфигурация осей" } },
+        { "v": { "zh": "≤40", "en": "≤40", "ru": "≤40" }, "u": { "zh": "t", "en": "t", "ru": "т" }, "l": { "zh": "额定载重", "en": "Rated payload", "ru": "Грузоподъемность" } },
+        { "v": { "zh": "30", "en": "30", "ru": "30" }, "u": { "zh": "+", "en": "+", "ru": "+" }, "l": { "zh": "可选车型", "en": "Models available", "ru": "Доступные модели" } }
+      ],
+      "extras": [
+        { "t": { "zh": "按需定制", "en": "Built to Order", "ru": "Под заказ" }, "d": { "zh": "尺寸、轴数、悬架、材质与涂装可选，支持二维/三维结构设计与工况适配。", "en": "Dimensions, axles, suspension, materials and paint are optional, with 2D/3D structural design and application matching.", "ru": "Размеры, оси, подвеска, материалы и окраска — на выбор; 2D/3D-проектирование под условия эксплуатации." } },
+        { "t": { "zh": "主力车型", "en": "Main Models", "ru": "Основные модели" }, "d": { "zh": "集装箱运输半挂车、仓栅式半挂车、罐式后翻半挂车、粉粒物料运输车。", "en": "Container semi-trailer, stake semi-trailer, rear-tipping tank semi-trailer and bulk powder tanker.", "ru": "Контейнерный полуприцеп, бортовой, полуприцеп-цистерна с задним опрокидыванием и полуприцеп-цистерна для сыпучих грузов." } },
+        { "t": { "zh": "出口车型", "en": "Export Models", "ru": "Экспортные модели" }, "d": { "zh": "面向中亚五国与俄罗斯，提供加强型车架、低温适应与本地化配置。", "en": "For Central Asia and Russia: reinforced frame, low-temperature package and localized configuration.", "ru": "Для стран Центральной Азии и России: усиленная рама, зимний пакет и локальная комплектация." } }
+      ],
+      "cta": { "zh": "获取详细参数", "en": "Get Detailed Specs", "ru": "Получить параметры" }
+    },
+    "cat2": {
+      "name": { "zh": "牵引车头", "en": "Tractor Head", "ru": "Тягач" },
+      "desc": {
+        "zh": "提供 4×2 / 6×4 牵引车头，匹配主流动力链与国六排放，可按线路工况推荐马力、速比与驾驶室配置。",
+        "en": "4×2 / 6×4 tractor heads with mainstream powertrains and China VI emissions. Horsepower, ratio and cab configuration are recommended for each route.",
+        "ru": "Тягачи 4×2 / 6×4 с современными силовыми агрегатами и экологическим стандартом China VI. Мощность, передаточное число и кабина подбираются под маршрут."
+      },
+      "specs": [
+        { "v": { "zh": "380–560", "en": "380–560", "ru": "380–560" }, "u": { "zh": "hp", "en": "hp", "ru": "л.с." }, "l": { "zh": "马力区间", "en": "Power range", "ru": "Диапазон мощности" } },
+        { "v": { "zh": "4×2·6×4", "en": "4×2·6×4", "ru": "4×2·6×4" }, "u": { "zh": "", "en": "", "ru": "" }, "l": { "zh": "驱动形式", "en": "Drive type", "ru": "Тип привода" } },
+        { "v": { "zh": "国六", "en": "China VI", "ru": "China VI" }, "u": { "zh": "", "en": "", "ru": "" }, "l": { "zh": "排放标准", "en": "Emission", "ru": "Экостандарт" } },
+        { "v": { "zh": "3", "en": "3", "ru": "3" }, "u": { "zh": "大", "en": "brands", "ru": "бренда" }, "l": { "zh": "动力品牌", "en": "Powertrain brands", "ru": "Бренды двигателей" } }
+      ],
+      "extras": [
+        { "t": { "zh": "选型匹配", "en": "Selection Matching", "ru": "Подбор" }, "d": { "zh": "按线路工况推荐 4×2 / 6×4 驱动形式、马力段与后桥速比。", "en": "Recommended 4×2 / 6×4 drive, power range and rear-axle ratio for each route.", "ru": "Рекомендации по приводу 4×2 / 6×4, мощности и передаточному числу моста под маршрут." } },
+        { "t": { "zh": "动力配置", "en": "Powertrain", "ru": "Силовой агрегат" }, "d": { "zh": "匹配主流动力链与国六排放，驾驶室、油箱与安全配置可选。", "en": "Mainstream powertrains and China VI emissions; cab, fuel tank and safety options.", "ru": "Современные силовые цепочки и China VI; кабина, бак и системы безопасности — опционально." } },
+        { "t": { "zh": "交付支持", "en": "Delivery Support", "ru": "Поддержка поставки" }, "d": { "zh": "新车上牌、保险与金融方案对接，整车交付即可投入运营。", "en": "Registration, insurance and finance arranged; ready to operate on delivery.", "ru": "Регистрация, страхование и финансирование — техника готова к работе." } }
+      ],
+      "cta": { "zh": "咨询车头配置", "en": "Ask About Configs", "ru": "Запросить комплектацию" }
+    },
+    "cat3": {
+      "name": { "zh": "一站式二手车", "en": "One-Stop Used Vehicles", "ru": "Б/у техника «под ключ»" },
+      "desc": {
+        "zh": "二手挂车与车头评估、检测、过户、置换与金融一站式办理，车况透明、手续合规、交付即用。",
+        "en": "Appraisal, inspection, transfer, trade-in and finance for used trailers and tractor heads — transparent condition, compliant paperwork, ready to use.",
+        "ru": "Оценка, диагностика, оформление, trade-in и финансирование б/у прицепов и тягачей — прозрачное состояние, легальные документы, готово к работе."
+      },
+      "specs": [
+        { "v": { "zh": "68", "en": "68", "ru": "68" }, "u": { "zh": "项", "en": "items", "ru": "пунктов" }, "l": { "zh": "车况检测", "en": "Condition checks", "ru": "Проверка состояния" } },
+        { "v": { "zh": "7", "en": "7", "ru": "7" }, "u": { "zh": "天", "en": "days", "ru": "дней" }, "l": { "zh": "过户交付", "en": "Transfer & delivery", "ru": "Оформление" } },
+        { "v": { "zh": "12", "en": "12", "ru": "12" }, "u": { "zh": "期", "en": "months", "ru": "мес." }, "l": { "zh": "金融分期", "en": "Finance terms", "ru": "Финансирование" } },
+        { "v": { "zh": "3", "en": "3", "ru": "3" }, "u": { "zh": "个月", "en": "months", "ru": "мес." }, "l": { "zh": "质保服务", "en": "Warranty", "ru": "Гарантия" } }
+      ],
+      "extras": [
+        { "t": { "zh": "车源评估", "en": "Vehicle Appraisal", "ru": "Оценка техники" }, "d": { "zh": "挂车与车头 68 项检测，出具车况报告，车况透明可查。", "en": "68-point inspection on trailers and tractor heads with a condition report.", "ru": "68 пунктов проверки прицепов и тягачей с отчетом о состоянии." } },
+        { "t": { "zh": "手续办理", "en": "Paperwork", "ru": "Документы" }, "d": { "zh": "过户、提档、保险一站代办，手续合规、交付即用。", "en": "Transfer, file transfer and insurance handled in one place.", "ru": "Переоформление, снятие с учета и страхование в одном месте." } },
+        { "t": { "zh": "置换金融", "en": "Trade-in & Finance", "ru": "Trade-in и рассрочка" }, "d": { "zh": "支持旧车置换与分期方案，降低车队更新成本。", "en": "Trade-in and installment plans reduce fleet renewal cost.", "ru": "Обмен старой техники и рассрочка снижают стоимость обновления парка." } }
+      ],
+      "cta": { "zh": "查看在售车源", "en": "View Stock", "ru": "Смотреть в наличии" }
+    },
+    "cat4": {
+      "name": { "zh": "维修售后", "en": "Repair & After-sales", "ru": "Ремонт и сервис" },
+      "desc": {
+        "zh": "维修保养、原厂配件、道路救援与上门服务，覆盖挂车与车头全系车型，让车辆保持高出勤率。",
+        "en": "Maintenance, genuine parts, roadside assistance and on-site service for the full range of trailers and tractor heads, keeping fleets on the road.",
+        "ru": "ТО, оригинальные запчасти, помощь на дороге и выездной сервис для всех прицепов и тягачей — техника остается в работе."
+      },
+      "specs": [
+        { "v": { "zh": "24", "en": "24", "ru": "24" }, "u": { "zh": "h", "en": "h", "ru": "ч" }, "l": { "zh": "服务响应", "en": "Service response", "ru": "Отклик сервиса" } },
+        { "v": { "zh": "100", "en": "100", "ru": "100" }, "u": { "zh": "%", "en": "%", "ru": "%" }, "l": { "zh": "原厂配件", "en": "Genuine parts", "ru": "Оригинальные запчасти" } },
+        { "v": { "zh": "30", "en": "30", "ru": "30" }, "u": { "zh": "+", "en": "+", "ru": "+" }, "l": { "zh": "服务网点", "en": "Service points", "ru": "Сервисных точек" } },
+        { "v": { "zh": "365", "en": "365", "ru": "365" }, "u": { "zh": "天", "en": "days", "ru": "дней" }, "l": { "zh": "全年无休", "en": "All year round", "ru": "Круглый год" } }
+      ],
+      "extras": [
+        { "t": { "zh": "维修保养", "en": "Maintenance", "ru": "ТО и ремонт" }, "d": { "zh": "挂车与车头常规保养、事故维修，按车型制定维修方案。", "en": "Routine maintenance and accident repair with model-specific plans.", "ru": "Плановое ТО и ремонт после ДТП по программе для каждой модели." } },
+        { "t": { "zh": "原厂配件", "en": "Genuine Parts", "ru": "Оригинальные запчасти" }, "d": { "zh": "原厂及品牌配件供应，常用件现货，保证维修时效。", "en": "Genuine and branded parts, fast-moving items in stock.", "ru": "Оригинальные и брендовые запчасти, ходовые позиции в наличии." } },
+        { "t": { "zh": "救援服务", "en": "Rescue Service", "ru": "Помощь на дороге" }, "d": { "zh": "24 小时响应，道路救援与上门服务，减少车辆停运损失。", "en": "24-hour response, roadside assistance and on-site service.", "ru": "Круглосуточный отклик, эвакуация и выездной сервис." } }
+      ],
+      "cta": { "zh": "预约维修保养", "en": "Book Service", "ru": "Записаться на сервис" }
+    }
+  }
+}

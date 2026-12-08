@@ -1,0 +1,199 @@
+{
+  "version": { "zh": "2026-11 版", "en": "Edition 2026-11", "ru": "Редакция 2026-11" },
+  "intro": {
+    "zh": "本页依据陕西赛骏《质量保修服务手册》（2026-11 版）整理，适用于赛骏半挂系列产品。完整条款以随车手册及正式文本为准。",
+    "en": "This page summarizes the Saijun Quality Warranty Service Manual (Edition 2026-11) for Saijun semi-trailer products. The manual supplied with the vehicle and the official text prevail.",
+    "ru": "Страница составлена по «Руководству по гарантийному обслуживанию» Saijun (редакция 2026-11) для полуприцепов Saijun. Приоритет имеют руководство с техникой и официальный текст."
+  },
+  "quick": [
+    { "v": "24", "u": { "zh": "个月", "en": "months", "ru": "мес." }, "l": { "zh": "主梁（纵梁）保修", "en": "Main girder warranty", "ru": "Гарантия на лонжерон" } },
+    { "v": "12", "u": { "zh": "个月", "en": "months", "ru": "мес." }, "l": { "zh": "牵引销 / EBS 保修", "en": "Kingpin / EBS warranty", "ru": "Гарантия на седло / EBS" } },
+    { "v": "6", "u": { "zh": "个月", "en": "months", "ru": "мес." }, "l": { "zh": "电气与液压附件", "en": "Electrical & hydraulic parts", "ru": "Электрика и гидравлика" } }
+  ],
+  "blocks": [
+    {
+      "id": "service",
+      "title": { "zh": "一、服务品牌与承诺", "en": "1. Service Brand", "ru": "1. Сервисный бренд" },
+      "kind": "list",
+      "items": [
+        { "zh": "服务品牌：“悦心”服务——主动培训回访、热情微笑服务、耐心倾听交流、周到细微服务、规范高效服务。", "en": "Service brand: “Yuexin” — proactive training and follow-up, warm and attentive service, patient communication, thoughtful detail and standardized efficiency.", "ru": "Сервисный бренд «Yuexin» — проактивное обучение и обратная связь, приветливый сервис, внимательное общение, забота о деталях и высокая эффективность." },
+        { "zh": "服务理念：尽心尽力，用心服务，愉悦客户。", "en": "Philosophy: dedicate every effort, serve with heart, delight the customer.", "ru": "Философия: полная отдача, сервис от души, радость клиента." },
+        { "zh": "服务宗旨：以尽心尽力的服务，追求客户喜悦之心。", "en": "Purpose: pursue customer delight through dedicated service.", "ru": "Цель: стремление к удовлетворённости клиента через качественный сервис." }
+      ]
+    },
+    {
+      "id": "promise",
+      "title": { "zh": "二、服务承诺", "en": "2. Service Commitments", "ru": "2. Обязательства сервиса" },
+      "kind": "list",
+      "items": [
+        { "zh": "赛骏及遍布全国的各签约服务站实行 24 小时服务，全天候提供优质服务与延伸服务。", "en": "Saijun and its contracted service stations nationwide operate 24 hours, providing quality and extended service around the clock.", "ru": "Saijun и договорные сервисные станции по всей стране работают круглосуточно, обеспечивая качественный и расширенный сервис." },
+        { "zh": "对赛骏产品提供终身免费技术服务。", "en": "Lifetime free technical service for Saijun products.", "ru": "Пожизненное бесплатное техническое обслуживание продукции Saijun." },
+        { "zh": "为客户提供 24 小时热线服务。", "en": "24-hour hotline service.", "ru": "Круглосуточная горячая линия." },
+        { "zh": "对首次购买批量较大的客户，安排技术服务人员提供现场指导和短期驻点服务。", "en": "For first-time bulk buyers, technical staff provide on-site guidance and short-term resident support.", "ru": "Для первых крупных закупок — выезд технических специалистов и краткосрочное сопровождение на месте." },
+        { "zh": "接到客户求助后，12 小时到达现场提供服务；偏远地区 24 小时到达（含服务站）。", "en": "After a request, service arrives on site within 12 hours; remote areas within 24 hours (including service stations).", "ru": "После обращения сервис прибывает на место в течение 12 часов; в отдалённые районы — 24 часов (включая станции)." },
+        { "zh": "为客户进行技术培训，帮助客户尽快正确地使用、维护车辆。", "en": "Technical training helps customers operate and maintain vehicles correctly.", "ru": "Техническое обучение помогает правильно эксплуатировать и обслуживать технику." },
+        { "zh": "对符合规定的车辆，质量保修期内免费负责“三包”服务。", "en": "Eligible vehicles receive free warranty, replacement and return service during the warranty period.", "ru": "Для соответствующих условиям машин — бесплатное гарантийное обслуживание в гарантийный период." }
+      ]
+    },
+    {
+      "id": "principle",
+      "title": { "zh": "三、质量保修原则", "en": "3. Warranty Principles", "ru": "3. Принципы гарантии" },
+      "kind": "list",
+      "items": [
+        { "zh": "用户按产品使用说明正常使用、保养和维护，且在保修期内，因设计、制造、装配及材料等质量问题造成的故障或零部件损坏，经赛骏服务部门（含签约服务站）鉴定确认后给予保修。", "en": "If the user operates and maintains the product as specified, failures or part damage caused by design, manufacturing, assembly or material quality during the warranty period are covered after confirmation by Saijun service (including contracted stations).", "ru": "При соблюдении правил эксплуатации и обслуживания неисправности и повреждения из-за конструкции, производства, сборки или материалов в гарантийный период покрываются после подтверждения сервисом Saijun (включая станции)." },
+        { "zh": "保修期起始日期为最终用户购车日期，或经销商（生产单位）向最终用户开具发票的日期。", "en": "The warranty starts on the end user's purchase date or the invoice date issued by the dealer (manufacturer) to the end user.", "ru": "Гарантия начинается с даты покупки конечным пользователем или даты счёта, выставленного дилером (производителем)." },
+        { "zh": "保修服务以修复为主：能修理的不更换零部件，能更换零部件的不更换总成，恢复产品技术性能指标。", "en": "Repair takes priority: repair rather than replace parts, replace parts rather than assemblies, restoring technical performance.", "ru": "Приоритет — ремонт: сначала ремонт, затем замена деталей, затем узлов; восстановление технических показателей." }
+      ]
+    },
+    {
+      "id": "condition",
+      "title": { "zh": "四、质量保修条件", "en": "4. Warranty Conditions", "ru": "4. Условия гарантии" },
+      "kind": "list",
+      "items": [
+        { "zh": "须提供完整、有效的《质量保修服务手册》，并按使用说明书和手册要求正常使用保养，否则视为自动放弃保修权。", "en": "A complete, valid Warranty Manual must be presented and the vehicle used and maintained as specified; otherwise warranty rights are deemed waived.", "ru": "Необходимо предъявить полное и действительное гарантийное руководство и соблюдать правила эксплуатации; иначе право на гарантию считается утраченным." },
+        { "zh": "赛骏仅对生产制造及改装部分实行保修；车辆主机在主机厂规定的行驶期限内，用户应到主机厂指定特约服务站进行保养，主机质量问题由主机厂及其特约服务站处理。", "en": "Saijun warrants only its manufacturing and modification. The chassis must be serviced at the chassis maker's designated stations within the specified period; chassis quality issues are handled by the chassis maker.", "ru": "Saijun гарантирует только собственное производство и доработку. Шасси обслуживается на станциях производителя шасси; его качество — зона ответственности производителя." },
+        { "zh": "保修只承担总成或零部件的维修费用，不承担因质量原因导致的运费、误工费、养路费、保险费及其他费用。", "en": "Warranty covers repair costs of assemblies or parts only, not freight, downtime, road tolls, insurance or other costs caused by quality issues.", "ru": "Гарантия покрывает только ремонт узлов и деталей, но не доставку, простой, дорожные сборы, страхование и прочие расходы." }
+      ]
+    },
+    {
+      "id": "exclusion",
+      "title": { "zh": "五、不予保修范围", "en": "5. Exclusions", "ru": "5. Исключения из гарантии" },
+      "kind": "list",
+      "collapsed": true,
+      "items": [
+        { "zh": "未按赛骏产品使用说明书规定使用、维护、保养的。", "en": "Use, maintenance or servicing not in accordance with the manual.", "ru": "Эксплуатация и обслуживание не по руководству." },
+        { "zh": "使用、维护、保养不当或人为造成车辆、零部件损坏的。", "en": "Damage caused by improper use, maintenance or human factors.", "ru": "Повреждения из-за неправильной эксплуатации, обслуживания или человеческого фактора." },
+        { "zh": "正常磨损件、消耗件、易碎件、玻璃制品、木制品、油液等不予保修，如刹车片、灯泡、保险、滤芯、润滑油脂、冷却液、电瓶液、防冻液及个别紧固件。", "en": "Normal wear parts, consumables, fragile items, glass, wood, oils and fluids are excluded, such as brake pads, bulbs, fuses, filters, grease, coolant, battery fluid, antifreeze and certain fasteners.", "ru": "Не покрываются нормальный износ, расходники, хрупкие изделия, стекло, дерево, масла и жидкости: колодки, лампы, предохранители, фильтры, смазки, антифриз, электролит и отдельный крепёж." },
+        { "zh": "严重超载、超限使用导致的损坏。", "en": "Damage from severe overloading or over-dimension operation.", "ru": "Повреждения из-за серьёзной перегрузки или превышения габаритов." },
+        { "zh": "用户私自改装、加装、施焊或拆除任何零部件所引起的部件和部位损坏及相关问题。", "en": "Damage and issues caused by unauthorized modification, addition, welding or removal of parts.", "ru": "Повреждения из-за самостоятельной модификации, сварки, установки или демонтажа деталей." },
+        { "zh": "超出保修有效期限的。", "en": "Claims beyond the warranty period.", "ru": "Обращения за пределами гарантийного срока." },
+        { "zh": "发生故障后，未经赛骏或签约服务站同意擅自处理或更换部件所引起的延续性部件及部位损坏。", "en": "Consequential damage from handling or parts replacement without Saijun or station approval.", "ru": "Последующие повреждения из-за самостоятельного ремонта или замены без согласования с Saijun." },
+        { "zh": "维修时使用非赛骏认可的非纯正零部件所产生的故障及损失。", "en": "Failures and losses caused by non-genuine parts not approved by Saijun.", "ru": "Неисправности и убытки из-за неоригинальных деталей, не одобренных Saijun." },
+        { "zh": "交通事故及重大事故，顾客或交警部门认为与产品质量有关，但未通知赛骏查证现场而擅自处理的。", "en": "Traffic or major accidents handled without notifying Saijun for on-site verification, where quality is alleged.", "ru": "ДТП и крупные аварии, урегулированные без вызова Saijun для осмотра, при заявлении о качестве." },
+        { "zh": "车辆运行中出现异常故障，用户未及时停车检查、排除而强行继续行驶造成的直接损坏及扩大损坏。", "en": "Direct or aggravated damage from continuing to drive with an abnormal fault without timely inspection.", "ru": "Прямые и расширенные повреждения из-за продолжения движения при неисправности без проверки." },
+        { "zh": "用户以各种理由拒绝、阻止服务站对车辆正常检查、分析鉴定及修复而引发的延误损失。", "en": "Delay losses caused by refusing or obstructing normal inspection, diagnosis and repair.", "ru": "Убытки из-за отказа или препятствования осмотру, диагностике и ремонту." },
+        { "zh": "洪水、闪电、风暴等不可抗力造成的车辆损坏。", "en": "Damage from force majeure such as flood, lightning or storm.", "ru": "Повреждения от форс-мажора: наводнение, молния, шторм." },
+        { "zh": "为满足当地政府法规要求而进行的维修调试和改装。", "en": "Repair, adjustment or modification to meet local government regulations.", "ru": "Ремонт, регулировка или доработка для соответствия местным нормам." },
+        { "zh": "运输途中因人为因素造成的产品缺陷，如车身表面磕碰、划伤及塑料、玻璃易损件丢失、损坏等，责任由承运人或承运单位承担。", "en": "Defects caused by human factors in transit, such as body dents, scratches, lost or damaged plastic and glass parts, are the carrier's responsibility.", "ru": "Дефекты при перевозке по вине людей (вмятины, царапины, утрата пластика и стекла) — ответственность перевозчика." },
+        { "zh": "因仓储时间较长（出厂日期一年以上）导致的零部件损坏、失效、生锈、油漆脱落、变色等，由仓储单位负责。", "en": "Damage, failure, rust, paint loss or discoloration from storage over one year after production are the storage party's responsibility.", "ru": "Повреждения, отказ, ржавчина, отслоение краски при хранении более года — ответственность хранителя." }
+      ]
+    },
+    {
+      "id": "coverage",
+      "title": { "zh": "六、质量保修期限", "en": "6. Warranty Periods", "ru": "6. Гарантийные сроки" },
+      "kind": "table",
+      "groups": [
+        {
+          "name": { "zh": "钢结构", "en": "Steel structure", "ru": "Металлоконструкция" },
+          "rows": [
+            { "part": { "zh": "主梁（纵梁）", "en": "Main girder (longitudinal beam)", "ru": "Главная балка (лонжерон)" }, "m": 24 },
+            { "part": { "zh": "副梁、车厢架、开门机构", "en": "Sub-frame, body frame, door mechanism", "ru": "Подрамник, каркас кузова, механизм дверей" }, "m": 6 },
+            { "part": { "zh": "边梁、横梁、箱体、侧防护栏、后保险杠、锁杆、锁头、轮罩支撑杆、侧帘张紧器", "en": "Side rails, cross members, body, side guards, rear bumper, locking bars, locks, mudguard stays, curtain tensioners", "ru": "Боковые балки, поперечины, кузов, боковая защита, задний бампер, замки, крепления крыльев, натяжители штор" }, "m": 6 }
+          ]
+        },
+        {
+          "name": { "zh": "牵引装置", "en": "Coupling", "ru": "Сцепное устройство" },
+          "rows": [
+            { "part": { "zh": "牵引销及安装板", "en": "Kingpin and mounting plate", "ru": "Седло и монтажная плита" }, "m": 12 }
+          ]
+        },
+        {
+          "name": { "zh": "电路与气路", "en": "Electrical & air", "ru": "Электрика и пневматика" },
+          "rows": [
+            { "part": { "zh": "EBS", "en": "EBS", "ru": "EBS" }, "m": 12 },
+            { "part": { "zh": "ABS、继动阀、手控阀、高度阀、制动气室、储气筒", "en": "ABS, relay valve, hand valve, height valve, brake chamber, air tank", "ru": "ABS, реле-клапан, ручной клапан, клапан уровня, тормозная камера, ресивер" }, "m": 6 },
+            { "part": { "zh": "气管接头、供气管路、线束及接头（控制管路不在保修范围）", "en": "Air fittings, supply lines, harness and connectors (control lines excluded)", "ru": "Пневмофитинги, магистрали, жгут и разъёмы (управляющие линии не покрываются)" }, "m": 6 }
+          ]
+        },
+        {
+          "name": { "zh": "液压系统", "en": "Hydraulics", "ru": "Гидравлика" },
+          "rows": [
+            { "part": { "zh": "取力器、油缸", "en": "Power take-off, cylinder", "ru": "Отбор мощности, гидроцилиндр" }, "m": 12 },
+            { "part": { "zh": "进出油口、油路接头、油管、油缸固定架、齿轮泵、液压油箱、分配阀、换向阀、多路阀、电磁阀、控制气阀、操纵阀、举升阀、限位阀", "en": "Ports, fittings, hoses, cylinder mounts, gear pump, tank, distributor, directional valve, multi-way valve, solenoid valve, control valve, lift valve, limit valve", "ru": "Порты, фитинги, рукава, крепления цилиндра, насос, бак, распределитель, клапаны: реверсивный, многоходовой, соленоидный, управления, подъёма, ограничения" }, "m": 6 }
+          ]
+        },
+        {
+          "name": { "zh": "鼓刹车轴", "en": "Drum brake axle", "ru": "Ось с барабанными тормозами" },
+          "rows": [
+            { "part": { "zh": "车轴轴体", "en": "Axle beam", "ru": "Балка оси" }, "m": 24, "km": 20 },
+            { "part": { "zh": "轮毂、制动鼓、轴承、轴头螺母、轮胎螺栓组件", "en": "Hub, brake drum, bearing, axle nut, wheel bolt kit", "ru": "Ступица, барабан, подшипник, гайка оси, крепёж колеса" }, "m": 12, "km": 10 },
+            { "part": { "zh": "凸轮轴、ABS 齿圈", "en": "Camshaft, ABS ring", "ru": "Кулак, зубчатое кольцо ABS" }, "m": 12, "km": 15 },
+            { "part": { "zh": "自动调整臂", "en": "Automatic slack adjuster", "ru": "Автоматический регулятор" }, "m": 12, "km": 10 },
+            { "part": { "zh": "手动调整臂", "en": "Manual slack adjuster", "ru": "Ручной регулятор" }, "m": 6, "km": 8 },
+            { "part": { "zh": "刹车片、油封、ABS 传感器", "en": "Brake pad, oil seal, ABS sensor", "ru": "Колодка, сальник, датчик ABS" }, "m": 6, "km": 5 }
+          ]
+        },
+        {
+          "name": { "zh": "盘刹车轴", "en": "Disc brake axle", "ru": "Ось с дисковыми тормозами" },
+          "rows": [
+            { "part": { "zh": "车轴轴体", "en": "Axle beam", "ru": "Балка оси" }, "m": 24, "km": 20 },
+            { "part": { "zh": "轮毂、连接螺栓、轴承、制动气室、制动钳、油封、轮胎螺栓组件", "en": "Hub, connecting bolts, bearing, brake chamber, caliper, oil seal, wheel bolt kit", "ru": "Ступица, болты, подшипник, тормозная камера, суппорт, сальник, крепёж колеса" }, "m": 12, "km": 10 },
+            { "part": { "zh": "制动盘（主机带液缓）", "en": "Brake disc (tractor with retarder)", "ru": "Тормозной диск (тягач с ретардером)" }, "m": 6, "km": 5 },
+            { "part": { "zh": "刹车片（主机带液缓）", "en": "Brake pad (tractor with retarder)", "ru": "Колодка (тягач с ретардером)" }, "m": 6, "km": 5 },
+            { "part": { "zh": "ABS 传感器", "en": "ABS sensor", "ru": "Датчик ABS" }, "m": 6, "km": 5 }
+          ]
+        },
+        {
+          "name": { "zh": "空气悬挂", "en": "Air suspension", "ru": "Пневмоподвеска" },
+          "rows": [
+            { "part": { "zh": "导向臂", "en": "Trailing arm", "ru": "Направляющий рычаг" }, "m": 24, "km": 20 },
+            { "part": { "zh": "支架焊接组件、减震器、紧固螺栓、上下夹板连接板压板", "en": "Bracket weldment, shock absorber, fasteners, clamp plates", "ru": "Кронштейны, амортизатор, крепёж, прижимные пластины" }, "m": 12, "km": 10 },
+            { "part": { "zh": "进口气囊", "en": "Imported air spring", "ru": "Импортная пневмоподушка" }, "m": 24, "km": 20 },
+            { "part": { "zh": "国产气囊", "en": "Domestic air spring", "ru": "Пневмоподушка местного производства" }, "m": 12, "km": 10 },
+            { "part": { "zh": "阀类、接头、储气筒", "en": "Valves, fittings, air tank", "ru": "Клапаны, фитинги, ресивер" }, "m": 12, "km": 10 },
+            { "part": { "zh": "耐磨板调节板、防震套橡胶件", "en": "Wear plate adjuster, rubber bushings", "ru": "Регулировочная пластина, резиновые втулки" }, "m": 6, "km": 5 }
+          ]
+        },
+        {
+          "name": { "zh": "机械悬挂", "en": "Mechanical suspension", "ru": "Рессорная подвеска" },
+          "rows": [
+            { "part": { "zh": "支架焊接组件、平衡梁、连杆、支板/托架、平衡梁轴", "en": "Bracket weldment, equalizer beam, linkage, support bracket, equalizer shaft", "ru": "Кронштейны, балансир, тяги, опоры, ось балансира" }, "m": 12, "km": 10 },
+            { "part": { "zh": "板簧、钢圈", "en": "Leaf spring, rim", "ru": "Рессора, обод" }, "m": 6, "km": 10 },
+            { "part": { "zh": "防震套等橡胶件、连杆轴", "en": "Rubber bushings, linkage shaft", "ru": "Резиновые втулки, ось тяги" }, "m": 6, "km": 5 },
+            { "part": { "zh": "轴套", "en": "Bushing sleeve", "ru": "Втулка" }, "m": 6, "km": 8 }
+          ]
+        },
+        {
+          "name": { "zh": "免维护鼓刹 / 盘刹车轴", "en": "Maintenance-free drum / disc axle", "ru": "Необслуживаемая ось (барабан / диск)" },
+          "rows": [
+            { "part": { "zh": "车轴轴体、轮毂总成、轴承、油封", "en": "Axle beam, hub assembly, bearing, oil seal", "ru": "Балка оси, ступица в сборе, подшипник, сальник" }, "m": 24, "km": 20 }
+          ]
+        },
+        {
+          "name": { "zh": "轮胎", "en": "Tyres", "ru": "Шины" },
+          "rows": [],
+          "text": { "zh": "按国家《汽车轮胎理赔工作管理办法（试行）》执行；因制造缺陷索赔时商标、胎号须完整；花纹剩余量小于 5 mm 不予理赔；使用不当、已修补或非质量问题不予理赔。", "en": "Handled under the national tyre claim rules; trademark and tyre number must be complete for manufacturing-defect claims; no claim when tread depth is below 5 mm, or for misuse, repaired tyres or non-quality causes.", "ru": "По национальным правилам компенсации по шинам; для заводского дефекта нужны товарный знак и номер шины; при остаточной глубине протектора менее 5 мм, при неправильной эксплуатации, ремонте или иных не связанных с качеством причинах компенсация не выплачивается." }
+        }
+      ],
+      "notes": [
+        { "zh": "A、富华、BPW 车桥按各自质量保修服务手册执行；未注明的零部件保修期按 6 个月（易损件除外）。", "en": "A. Fuwa and BPW axles follow their own warranty manuals; unlisted parts are covered for 6 months (wear parts excluded).", "ru": "A. Оси Fuwa и BPW — по их руководствам; для неуказанных деталей — 6 месяцев (кроме изнашиваемых)." },
+        { "zh": "B、保修期不延续，保修服务后的日期不顺延整车或零部件保修期。", "en": "B. Warranty periods are not extended after a warranty service.", "ru": "B. Гарантийные сроки не продлеваются после гарантийного ремонта." },
+        { "zh": "C、盘刹车轴按国家标准需牵引车配液缓系统；牵引车未配液缓的盘刹车轴半挂车不适用保修条款。", "en": "C. Disc brake axles require a tractor retarder per national standards; semi-trailers with disc axles and tractors without retarders are not covered.", "ru": "C. Дисковые оси требуют ретардера тягача по нормам; при его отсутствии гарантия не применяется." },
+        { "zh": "D、特种车产品如超出上述保修标准，请及时联系赛骏售后服务部。", "en": "D. For special vehicles beyond these standards, contact Saijun after-sales service.", "ru": "D. Для спецтехники вне указанных норм обращайтесь в сервис Saijun." }
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": { "zh": "七、新挂提车保养注意事项", "en": "7. Delivery & Maintenance Notes", "ru": "7. Приёмка и обслуживание" },
+      "kind": "list",
+      "items": [
+        { "zh": "提车后观察四轮是否平衡。不同品牌牵引盘高度不一，可能造成挂车车桥高度不平衡、吃胎；必要时做四轮定位或钢板加垫片平衡车桥高度。", "en": "Check four-wheel balance after delivery. Tractor fifth-wheel heights vary and may cause axle height imbalance and tyre wear; align or shim the suspension if needed.", "ru": "После приёмки проверьте баланс колёс. Высота седла у разных тягачей различается, возможен перекос осей и износ шин; при необходимости отрегулируйте или поставьте прокладки." },
+        { "zh": "转锁翻转卡式新能源侧翻上户后，检查左侧翻转轴，右侧千万不能卡住，否则翻起会损坏车辆（卡簧可拆掉或焊住）。", "en": "For new-energy side-tipper models, check the left pivot after registration; the right side must not be stuck, or lifting may damage the vehicle (the circlip may be removed or welded).", "ru": "Для бортовых самосвалов на новой энергии проверьте левую ось поворота; правая не должна заклинивать, иначе подъём повредит машину (стопорное кольцо можно снять или приварить)." },
+        { "zh": "新车桥提车后 2–3 万公里进行拔轮保养，有利于车桥轴承。", "en": "Service the wheel hubs at 20,000–30,000 km after delivery to protect axle bearings.", "ru": "Через 20–30 тыс. км после выдачи обслужите ступицы для защиты подшипников." },
+        { "zh": "正常配置拉标吨；四油缸版理论可顶 50 吨（干货），湿货 42 吨以上需定制 5 油缸版。油缸起至 90% 时切记关闭多路阀，避免压力过大造成爆缸、缸体膨胀、脱节，以上不属质保范围。", "en": "Standard configuration is for rated loads; the four-cylinder version can theoretically lift 50 t (dry cargo); wet cargo above 42 t requires the five-cylinder version. Close the multi-way valve at 90% lift to avoid over-pressure damage, which is not covered.", "ru": "Стандартная версия — под номинальную нагрузку; четыре цилиндра — до 50 т (сухой груз); влажный груз свыше 42 т требует пяти цилиндров. При 90% подъёма закройте многоходовой клапан во избежание перегрузки — не гарантия." },
+        { "zh": "新能源车型安装取力器要选 90 以上油泵；加注液压油后检查油路是否异常，并紧固各阀件。", "en": "For new-energy models, use a pump rated 90 or above for the PTO; after filling hydraulic oil, check the circuit and tighten all valves.", "ru": "Для моделей на новой энергии используйте насос 90+ для отбора мощности; после заправки масла проверьте контур и затяните клапаны." },
+        { "zh": "提车时检查轮胎气压、轮胎螺丝、钢板螺丝、气泵螺丝，并经常检查拉臂销子。螺丝自然松动脱出，因车主疏忽检查造成的损失由车主承担。", "en": "Check tyre pressure, wheel bolts, spring bolts, air-pump bolts and regularly check linkage pins. Losses from loosened fasteners due to owner neglect are the owner's responsibility.", "ru": "Проверьте давление в шинах, болты колёс, рессор, компрессора и регулярно — пальцы тяг. Убытки из-за ослабшего крепежа по недосмотру — ответственность владельца." },
+        { "zh": "定制新挂漆面需阴干一段时间以增强附着力，提车一个月内不要洗车。", "en": "Custom paint should cure in shade to improve adhesion; do not wash the vehicle within one month of delivery.", "ru": "Заказная окраска должна сушиться в тени для адгезии; не мойте машину в течение месяца после выдачи." }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": { "zh": "八、服务咨询", "en": "8. Service Contact", "ru": "8. Контакты сервиса" },
+      "kind": "contact",
+      "items": [
+        { "zh": "24 小时服务热线：18992982500", "en": "24-hour service hotline: 18992982500", "ru": "Круглосуточная горячая линия: 18992982500" },
+        { "zh": "本手册内容解释权归陕西赛骏专用车制造有限公司客户服务部，内容如有更改恕不另行通知。", "en": "The Customer Service Department of Shaanxi Saijun Special Vehicle Manufacturing Co., Ltd. reserves the right of interpretation; contents may change without notice.", "ru": "Право толкования принадлежит отделу сервиса Shaanxi Saijun Special Vehicle Manufacturing Co., Ltd.; содержание может меняться без уведомления." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+/* ==========================================================
+   获取报价弹窗（按 IP 国家切换 微信 / WhatsApp）
+   ========================================================== */
+.qf-quote{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;padding:24px;}
+.qf-quote.open{display:flex;}
+.qf-quote-mask{position:absolute;inset:0;background:rgba(2,5,8,.76);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);}
+.qf-quote-box{
+  position:relative;width:min(380px,100%);padding:30px 28px 26px;border-radius:16px;
+  border:1px solid rgba(61,155,255,.36);text-align:center;
+  background:linear-gradient(168deg,#111720,#080b0f 72%);
+  box-shadow:0 30px 80px rgba(0,0,0,.68),inset 0 0 46px rgba(10,99,201,.12);
+  animation:qfQuoteIn .28s cubic-bezier(.2,.8,.2,1) both;
+}
+@keyframes qfQuoteIn{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.qf-quote-box::before,.qf-quote-box::after{
+  content:"";position:absolute;width:15px;height:15px;border:1px solid rgba(61,155,255,.75);
+}
+.qf-quote-box::before{left:-1px;top:-1px;border-right:0;border-bottom:0;}
+.qf-quote-box::after{right:-1px;bottom:-1px;border-left:0;border-top:0;}
+.qf-quote-close{
+  position:absolute;right:10px;top:10px;width:34px;height:34px;line-height:1;
+  border:0;background:transparent;color:#7e96a8;font-size:24px;cursor:pointer;
+  border-radius:8px;transition:.2s;
+}
+.qf-quote-close:hover{color:#fff;background:rgba(255,255,255,.07);}
+.qf-quote-en{margin:0;font-size:10px;letter-spacing:.34em;color:#3ee0ff;opacity:.85;}
+.qf-quote-box h3{margin:10px 0 0;font-size:22px;font-weight:700;letter-spacing:.03em;color:#fff;}
+.qf-quote-sub{margin:9px 0 0;font-size:12.5px;line-height:1.7;color:#8fa6b8;}
+.qf-channel{
+  display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:7px 15px;
+  border:1px solid rgba(61,155,255,.42);border-radius:999px;
+  background:rgba(10,99,201,.16);color:#c7e3ff;font-size:12px;letter-spacing:.08em;
+}
+.qf-channel i{width:6px;height:6px;border-radius:50%;background:#3ecf8e;box-shadow:0 0 10px #3ecf8e;}
+.qf-channel.pending i{background:#ffb02e;box-shadow:0 0 10px #ffb02e;animation:qfPulse 1s infinite;}
+@keyframes qfPulse{50%{opacity:.25}}
+.qf-qr{
+  position:relative;width:200px;height:200px;margin:20px auto 12px;
+  background:#fff;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.35);overflow:hidden;
+}
+.qf-qr img{width:100%;height:100%;object-fit:contain;display:block;padding:6px;}
+.qf-quote-box.wa .qf-qr{display:none;}
+.qf-qr-label{margin:0;font-size:12px;letter-spacing:.12em;color:#b9cfdf;}
+.qf-quote-box.wa .qf-qr-label{display:none;}
+.qf-wa-btn{
+  display:none;align-items:center;justify-content:center;gap:9px;width:100%;height:44px;
+  margin:20px auto 0;padding:0 20px;border-radius:999px;
+  background:linear-gradient(160deg,#2ee06f,#1faa52);color:#fff;font-size:13px;font-weight:600;
+  letter-spacing:.4px;text-decoration:none;box-shadow:0 12px 28px -12px rgba(31,170,82,.85);
+  transition:transform .2s;
+}
+.qf-wa-btn:hover{transform:translateY(-1px);}
+.qf-wa-btn svg{width:20px;height:20px;fill:currentColor;}
+.qf-quote-box.wa .qf-wa-btn{display:flex;}
+.qf-phone{
+  margin-top:16px;padding-top:13px;border-top:1px solid rgba(255,255,255,.09);
+  display:flex;flex-direction:column;align-items:center;gap:4px;
+}
+.qf-phone-label{font-size:10.5px;letter-spacing:.14em;color:#7e96a8;}
+.qf-phone a{font-size:17px;font-weight:600;letter-spacing:.4px;color:#7db6ff;text-decoration:none;transition:color .2s;}
+.qf-phone a:hover{color:#a8ccff;}
+.qf-note{margin:12px 0 0;font-size:12px;line-height:1.8;color:#7e96a8;}
+body.qf-lock{overflow:hidden;}
+@media (max-width:420px){
+  .qf-quote-box{padding:26px 20px 22px;}
+  .qf-quote-box h3{font-size:20px;}
+  .qf-qr{width:176px;height:176px;}
+  .qf-wa-btn{height:42px;font-size:12.5px;}
+  .qf-phone a{font-size:16px;}
+}

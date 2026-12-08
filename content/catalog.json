@@ -1,0 +1,637 @@
+{
+  "updated": "2026-12-08",
+  "categories": {
+    "trailer": {
+      "models": [
+        {
+          "id": "tr-container",
+          "name": { "zh": "集装箱运输半挂车", "en": "Container Semi-Trailer", "ru": "Контейнерный полуприцеп" },
+          "tag": { "zh": "干线物流 / 港口倒运", "en": "Trunk logistics / Port", "ru": "Магистрали / Порт" },
+          "cover": "assets/img/vehicles/container-1.jpg",
+          "gallery": ["assets/img/vehicles/container-1.jpg", "assets/img/vehicles/container-loaded.jpg", "assets/img/vehicles/container-2.jpg", "assets/img/vehicles/delivery-1.jpg"],
+          "brief": { "zh": "专门用于 20、40、45、48 英尺集装箱运输，结构合理、操作可靠，载重 33.0–33.6 吨。", "en": "Built for 20/40/45/48 ft containers, with reliable structure and 33.0–33.6 t payload.", "ru": "Для контейнеров 20, 40, 45 и 48 футов; надёжная конструкция, грузоподъёмность 33,0–33,6 т." },
+          "specs": [
+            { "k": { "zh": "车辆尺寸", "en": "Dimensions", "ru": "Габариты" }, "v": { "zh": "12450×2500×1550/1650 mm", "en": "12450×2500×1550/1650 mm", "ru": "12450×2500×1550/1650 мм" } },
+            { "k": { "zh": "轴数", "en": "Axle count", "ru": "Число осей" }, "v": { "zh": "3", "en": "3", "ru": "3" } },
+            { "k": { "zh": "轮胎", "en": "Tyres", "ru": "Шины" }, "v": { "zh": "11.00R20 12PR / 12R22.5 12PR / 11R22.5 12PR", "en": "11.00R20 12PR / 12R22.5 12PR / 11R22.5 12PR", "ru": "11.00R20 12PR / 12R22.5 12PR / 11R22.5 12PR" } },
+            { "k": { "zh": "自重", "en": "Tare weight", "ru": "Снаряжённая масса" }, "v": { "zh": "6200/6500/6800 kg", "en": "6200/6500/6800 kg", "ru": "6200/6500/6800 кг" } },
+            { "k": { "zh": "轴距", "en": "Wheelbase", "ru": "Колёсная база" }, "v": { "zh": "6880+1310+1310 / 7180+1310+1310 / 7480+1310+1310 mm", "en": "6880+1310+1310 / 7180+1310+1310 / 7480+1310+1310 mm", "ru": "6880+1310+1310 / 7180+1310+1310 / 7480+1310+1310 мм" } },
+            { "k": { "zh": "载重", "en": "Payload", "ru": "Грузоподъёмность" }, "v": { "zh": "33000/33200/33600 kg", "en": "33000/33200/33600 kg", "ru": "33000/33200/33600 кг" } },
+            { "k": { "zh": "总质量", "en": "GVW", "ru": "Полная масса" }, "v": { "zh": "37300 kg", "en": "37300 kg", "ru": "37300 кг" } },
+            { "k": { "zh": "钢板", "en": "Leaf springs", "ru": "Рессоры" }, "v": { "zh": "4/8/10", "en": "4/8/10", "ru": "4/8/10" } },
+            { "k": { "zh": "ABS", "en": "ABS", "ru": "ABS" }, "v": { "zh": "4S/2M", "en": "4S/2M", "ru": "4S/2M" } }
+          ],
+          "highlights": [
+            { "zh": "载重 33.0–33.6 吨，适配 20–48 英尺集装箱", "en": "33.0–33.6 t payload for 20–48 ft containers", "ru": "Грузоподъёмность 33,0–33,6 т для контейнеров 20–48 футов" },
+            { "zh": "自重 6.2–6.8 吨，兼顾轻量化与承载", "en": "Tare weight 6.2–6.8 t, balancing lightweight design and load capacity", "ru": "Снаряжённая масса 6,2–6,8 т — лёгкость и грузоподъёмность" },
+            { "zh": "贯穿梁 700 MPa，副梁与门芯板 1500 MPa 高强度钢", "en": "700 MPa cross members; 1500 MPa sub-frame and door panels", "ru": "Поперечины 700 МПа; подрамник и панели дверей 1500 МПа" }
+          ]
+        },
+        {
+          "id": "tr-stake",
+          "name": { "zh": "仓栅式半挂车", "en": "Stake Semi-Trailer", "ru": "Бортовой полуприцеп" },
+          "tag": { "zh": "农副产品 / 散杂货", "en": "Agricultural / General cargo", "ru": "Сельхозгрузы / Генеральные" },
+          "cover": "assets/img/vehicles/stake-1.jpg",
+          "gallery": ["assets/img/vehicles/stake-1.jpg", "assets/img/vehicles/stake-2.jpg", "assets/img/vehicles/stake-3.jpg"],
+          "brief": { "zh": "高强仓栅结构，装卸灵活，适合农副产品、轻抛货与散杂货运输。", "en": "High-strength stake structure for flexible loading of agricultural, light and general cargo.", "ru": "Высокопрочный борт для гибкой погрузки сельхозгрузов и генеральных грузов." },
+          "specs": [
+            { "k": { "zh": "车辆尺寸", "en": "Dimensions", "ru": "Габариты" }, "v": { "zh": "13000×2500×2700 mm", "en": "13000×2500×2700 mm", "ru": "13000×2500×2700 мм" } },
+            { "k": { "zh": "轴数", "en": "Axle count", "ru": "Число осей" }, "v": { "zh": "3", "en": "3", "ru": "3" } },
+            { "k": { "zh": "轮胎", "en": "Tyres", "ru": "Шины" }, "v": { "zh": "12R22.5", "en": "12R22.5", "ru": "12R22.5" } },
+            { "k": { "zh": "载重", "en": "Payload", "ru": "Грузоподъёмность" }, "v": { "zh": "≤35 t", "en": "≤35 t", "ru": "≤35 т" } },
+            { "k": { "zh": "钢板", "en": "Leaf springs", "ru": "Рессоры" }, "v": { "zh": "钢板弹簧", "en": "Leaf spring", "ru": "Рессорная" } },
+            { "k": { "zh": "ABS", "en": "ABS", "ru": "ABS" }, "v": { "zh": "ABS / 双回路", "en": "ABS / dual circuit", "ru": "ABS / двухконтурная" } }
+          ],
+          "highlights": [
+            { "zh": "仓栅立柱可拆卸，装卸效率高", "en": "Removable stakes for efficient loading", "ru": "Съёмные стойки для быстрой погрузки" },
+            { "zh": "边梁加强，适应频繁装卸", "en": "Reinforced side rails for frequent loading", "ru": "Усиленные боковые балки" },
+            { "zh": "可按货物高度定制仓栅尺寸", "en": "Stake height customizable to cargo", "ru": "Высота борта под груз" }
+          ]
+        },
+        {
+          "id": "tr-flatbed",
+          "name": { "zh": "栏板半挂车", "en": "Flatbed Semi-Trailer", "ru": "Бортовой полуприцеп-платформа" },
+          "tag": { "zh": "钢材 / 建材运输", "en": "Steel / Building materials", "ru": "Металл / Стройматериалы" },
+          "cover": "assets/img/vehicles/flatbed-1.jpg",
+          "gallery": ["assets/img/vehicles/flatbed-1.jpg", "assets/img/vehicles/flatbed-2.jpg"],
+          "brief": { "zh": "低重心栏板结构，承载能力强，适合钢材、建材与大型设备运输。", "en": "Low-centre flatbed with strong load capacity for steel, building materials and equipment.", "ru": "Низкая платформа с высокой грузоподъёмностью для металла и оборудования." },
+          "specs": [
+            { "k": { "zh": "车辆尺寸", "en": "Dimensions", "ru": "Габариты" }, "v": { "zh": "13000×2500×600 mm", "en": "13000×2500×600 mm", "ru": "13000×2500×600 мм" } },
+            { "k": { "zh": "轴数", "en": "Axle count", "ru": "Число осей" }, "v": { "zh": "3", "en": "3", "ru": "3" } },
+            { "k": { "zh": "轮胎", "en": "Tyres", "ru": "Шины" }, "v": { "zh": "12R22.5", "en": "12R22.5", "ru": "12R22.5" } },
+            { "k": { "zh": "载重", "en": "Payload", "ru": "Грузоподъёмность" }, "v": { "zh": "≤40 t", "en": "≤40 t", "ru": "≤40 т" } },
+            { "k": { "zh": "钢板", "en": "Leaf springs", "ru": "Рессоры" }, "v": { "zh": "钢板弹簧", "en": "Leaf spring", "ru": "Рессорная" } },
+            { "k": { "zh": "ABS", "en": "ABS", "ru": "ABS" }, "v": { "zh": "ABS / 双回路", "en": "ABS / dual circuit", "ru": "ABS / двухконтурная" } }
+          ],
+          "highlights": [
+            { "zh": "纵梁加厚，重载不变形", "en": "Thickened girders for heavy loads", "ru": "Утолщённые лонжероны под тяжёлые грузы" },
+            { "zh": "栏板可翻折，适配多种货物", "en": "Foldable side panels for versatile cargo", "ru": "Откидные борта под разные грузы" },
+            { "zh": "可选装紧绳器与防滑底板", "en": "Optional lashing winches and anti-slip floor", "ru": "Опционально лебёдки и противоскользящий пол" }
+          ]
+        },
+        {
+          "id": "tr-powder",
+          "name": { "zh": "粉粒物料运输半挂车", "en": "Bulk Powder Tanker", "ru": "Полуприцеп-цистерна для сыпучих" },
+          "tag": { "zh": "水泥 / 粉煤灰", "en": "Cement / Fly ash", "ru": "Цемент / Зола" },
+          "cover": "assets/img/vehicles/powder-tank-1.jpg",
+          "gallery": ["assets/img/vehicles/powder-tank-1.jpg", "assets/img/vehicles/powder-tank-2.jpg", "assets/img/vehicles/powder-tank-3.jpg", "assets/img/vehicles/powder-tank-4.jpg"],
+          "brief": { "zh": "流化床罐体结构，卸料快、残余低，适合水泥、粉煤灰等散装物料。", "en": "Fluidized-bed tank for fast discharge and low residue with cement and fly ash.", "ru": "Цистерна с псевдоожиженным слоем: быстрая разгрузка и низкий остаток." },
+          "specs": [
+            { "k": { "zh": "车辆尺寸", "en": "Dimensions", "ru": "Габариты" }, "v": { "zh": "10000/9300×2500×4000 mm", "en": "10000/9300×2500×4000 mm", "ru": "10000/9300×2500×4000 мм" } },
+            { "k": { "zh": "轴数", "en": "Axle count", "ru": "Число осей" }, "v": { "zh": "3", "en": "3", "ru": "3" } },
+            { "k": { "zh": "轮胎", "en": "Tyres", "ru": "Шины" }, "v": { "zh": "11.00R20 12PR / 12R22.5 12PR / 11R22.5 12PR", "en": "11.00R20 12PR / 12R22.5 12PR / 11R22.5 12PR", "ru": "11.00R20 12PR / 12R22.5 12PR / 11R22.5 12PR" } },
+            { "k": { "zh": "自重", "en": "Tare weight", "ru": "Снаряжённая масса" }, "v": { "zh": "8200/7460 kg", "en": "8200/7460 kg", "ru": "8200/7460 кг" } },
+            { "k": { "zh": "轴距", "en": "Wheelbase", "ru": "Колёсная база" }, "v": { "zh": "5355+1310+1310 / 5100+1310+1310 mm", "en": "5355+1310+1310 / 5100+1310+1310 mm", "ru": "5355+1310+1310 / 5100+1310+1310 мм" } },
+            { "k": { "zh": "载重", "en": "Payload", "ru": "Грузоподъёмность" }, "v": { "zh": "31800/32540 kg", "en": "31800/32540 kg", "ru": "31800/32540 кг" } },
+            { "k": { "zh": "总质量", "en": "GVW", "ru": "Полная масса" }, "v": { "zh": "40000 kg", "en": "40000 kg", "ru": "40000 кг" } },
+            { "k": { "zh": "钢板", "en": "Leaf springs", "ru": "Рессоры" }, "v": { "zh": "3/4/8/10", "en": "3/4/8/10", "ru": "3/4/8/10" } },
+            { "k": { "zh": "ABS", "en": "ABS", "ru": "ABS" }, "v": { "zh": "4S/2M", "en": "4S/2M", "ru": "4S/2M" } }
+          ],
+          "highlights": [
+            { "zh": "双仓独立控制，卸料更彻底", "en": "Dual compartments for thorough discharge", "ru": "Две секции для полной разгрузки" },
+            { "zh": "压力安全阀与防误操作装置", "en": "Pressure relief valve and mis-operation protection", "ru": "Предохранительный клапан и защита" },
+            { "zh": "可提供低温适应出口版本", "en": "Cold-climate export version available", "ru": "Экспортная версия для холода" }
+          ]
+        },
+        {
+          "id": "tr-tankdump",
+          "name": { "zh": "罐式后翻半挂车", "en": "Rear-Tipping Tank Semi-Trailer", "ru": "Полуприцеп-цистерна с задним опрокидыванием" },
+          "tag": { "zh": "中密度颗粒 / 水泥 / 粉煤灰", "en": "Granular / Cement / Fly ash", "ru": "Гранулы / Цемент / Зола" },
+          "cover": "assets/img/vehicles/powder-1.jpg",
+          "gallery": ["assets/img/vehicles/powder-1.jpg", "assets/img/vehicles/powder-3.jpg"],
+          "brief": { "zh": "液压后翻卸料结构，适合中密度颗粒物料、水泥、粉煤灰等散装物料，卸料彻底、残余低。", "en": "Hydraulic rear-tipping discharge for medium-density granular materials, cement and fly ash — thorough discharge with low residue.", "ru": "Гидравлическое заднее опрокидывание для сыпучих материалов средней плотности, цемента и золы — полная разгрузка с малым остатком." },
+          "specs": [
+            { "k": { "zh": "车辆尺寸", "en": "Dimensions", "ru": "Габариты" }, "v": { "zh": "9600×2500×3800 mm", "en": "9600×2500×3800 mm", "ru": "9600×2500×3800 мм" } },
+            { "k": { "zh": "轴数", "en": "Axle count", "ru": "Число осей" }, "v": { "zh": "3", "en": "3", "ru": "3" } },
+            { "k": { "zh": "载重", "en": "Payload", "ru": "Грузоподъёмность" }, "v": { "zh": "≤32 t", "en": "≤32 t", "ru": "≤32 т" } },
+            { "k": { "zh": "ABS", "en": "ABS", "ru": "ABS" }, "v": { "zh": "ABS / 双回路", "en": "ABS / dual circuit", "ru": "ABS / двухконтурная" } }
+          ],
+          "highlights": [
+            { "zh": "液压后翻卸料，卸料快、残余低", "en": "Hydraulic rear tipping for fast, thorough discharge", "ru": "Гидравлическое опрокидывание для быстрой полной разгрузки" },
+            { "zh": "罐体加强结构，自重更轻", "en": "Reinforced tank structure with lower tare weight", "ru": "Усиленная конструкция цистерны со сниженной массой" },
+            { "zh": "罐口密封，防潮防污染", "en": "Sealed hatches against moisture and dirt", "ru": "Герметичные люки от влаги и грязи" }
+          ]
+        },
+        {
+          "id": "tr-lowbed",
+          "name": { "zh": "低平板半挂车", "en": "Low-Bed Semi-Trailer", "ru": "Низкорамный полуприцеп" },
+          "tag": { "zh": "工程机械 / 大件运输", "en": "Machinery / Heavy haul", "ru": "Техника / Негабарит" },
+          "cover": "assets/img/vehicles/lowbed-multi-1.jpg",
+          "gallery": ["assets/img/vehicles/lowbed-multi-1.jpg", "assets/img/vehicles/lowbed-1.jpg"],
+          "brief": { "zh": "低离地高度与加强平台，适合挖掘机、工程机械与大型设备运输。", "en": "Low deck height and reinforced platform for excavators, machinery and heavy equipment.", "ru": "Низкая платформа и усиленная рама для экскаваторов и негабарита." },
+          "specs": [
+            { "k": { "zh": "车辆尺寸", "en": "Dimensions", "ru": "Габариты" }, "v": { "zh": "13000×3000×1100 mm", "en": "13000×3000×1100 mm", "ru": "13000×3000×1100 мм" } },
+            { "k": { "zh": "轴数", "en": "Axle count", "ru": "Число осей" }, "v": { "zh": "3 / 4", "en": "3 / 4", "ru": "3 / 4" } },
+            { "k": { "zh": "轮胎", "en": "Tyres", "ru": "Шины" }, "v": { "zh": "12R22.5", "en": "12R22.5", "ru": "12R22.5" } },
+            { "k": { "zh": "载重", "en": "Payload", "ru": "Грузоподъёмность" }, "v": { "zh": "≤60 t", "en": "≤60 t", "ru": "≤60 т" } },
+            { "k": { "zh": "钢板", "en": "Leaf springs", "ru": "Рессоры" }, "v": { "zh": "液压 / 钢板", "en": "Hydraulic / leaf spring", "ru": "Гидравлическая / рессорная" } },
+            { "k": { "zh": "ABS", "en": "ABS", "ru": "ABS" }, "v": { "zh": "ABS / 双回路", "en": "ABS / dual circuit", "ru": "ABS / двухконтурная" } }
+          ],
+          "highlights": [
+            { "zh": "低平板结构，上下坡更平稳", "en": "Low deck for stable loading", "ru": "Низкая платформа для устойчивой погрузки" },
+            { "zh": "爬梯与支腿加强", "en": "Reinforced ramps and landing legs", "ru": "Усиленные трапы и опоры" },
+            { "zh": "可选液压爬梯与扩展平台", "en": "Optional hydraulic ramps and extensions", "ru": "Опционально гидротрапы и расширения" }
+          ]
+        },
+        {
+          "id": "tr-dump",
+          "name": { "zh": "重型自卸半挂车", "en": "Heavy Dump Semi-Trailer", "ru": "Тяжёлый самосвальный полуприцеп" },
+          "tag": { "zh": "砂石 / 煤炭 / 粮食饲料", "en": "Sand / Coal / Grain", "ru": "Песок / Уголь / Зерно" },
+          "cover": "assets/img/vehicles/dump-1.jpg",
+          "gallery": ["assets/img/vehicles/dump-1.jpg", "assets/img/vehicles/dump-export-1.jpg"],
+          "brief": { "zh": "底盘采用各底盘厂家生产的专用底盘，技术先进、性能可靠；先进软件优化设计，满足客户个性化需求。", "en": "Special-purpose chassis from leading suppliers — advanced, reliable and optimized by software to meet individual needs.", "ru": "Специализированное шасси от ведущих производителей — надёжное, оптимизированное под индивидуальные задачи." },
+          "specs": [
+            { "k": { "zh": "车辆尺寸", "en": "Dimensions", "ru": "Габариты" }, "v": { "zh": "10500/11000/11500×2500/2550×3500/3300/3100/3000/2900/2800/2700 mm", "en": "10500/11000/11500×2500/2550×3500/3300/3100/3000/2900/2800/2700 mm", "ru": "10500/11000/11500×2500/2550×3500/3300/3100/3000/2900/2800/2700 мм" } },
+            { "k": { "zh": "轴数", "en": "Axle count", "ru": "Число осей" }, "v": { "zh": "3", "en": "3", "ru": "3" } },
+            { "k": { "zh": "轮胎", "en": "Tyres", "ru": "Шины" }, "v": { "zh": "11.00R20 12PR / 12R22.5 12PR / 11R22.5 12PR", "en": "11.00R20 12PR / 12R22.5 12PR / 11R22.5 12PR", "ru": "11.00R20 12PR / 12R22.5 12PR / 11R22.5 12PR" } },
+            { "k": { "zh": "自重", "en": "Tare weight", "ru": "Снаряжённая масса" }, "v": { "zh": "7000/6700/6400 kg", "en": "7000/6700/6400 kg", "ru": "7000/6700/6400 кг" } },
+            { "k": { "zh": "轴距", "en": "Wheelbase", "ru": "Колёсная база" }, "v": { "zh": "5580+1310+1310 / 5810+1310+1310 / 5310+1310+1310 / 5080+1310+1310 mm", "en": "5580+1310+1310 / 5810+1310+1310 / 5310+1310+1310 / 5080+1310+1310 mm", "ru": "5580+1310+1310 / 5810+1310+1310 / 5310+1310+1310 / 5080+1310+1310 мм" } },
+            { "k": { "zh": "载重", "en": "Payload", "ru": "Грузоподъёмность" }, "v": { "zh": "33000/33300/33600 kg", "en": "33000/33300/33600 kg", "ru": "33000/33300/33600 кг" } },
+            { "k": { "zh": "总质量", "en": "GVW", "ru": "Полная масса" }, "v": { "zh": "40000 kg", "en": "40000 kg", "ru": "40000 кг" } },
+            { "k": { "zh": "钢板", "en": "Leaf springs", "ru": "Рессоры" }, "v": { "zh": "1/3/4/7/8/10/12/13/16", "en": "1/3/4/7/8/10/12/13/16", "ru": "1/3/4/7/8/10/12/13/16" } },
+            { "k": { "zh": "ABS", "en": "ABS", "ru": "ABS" }, "v": { "zh": "4S/2M", "en": "4S/2M", "ru": "4S/2M" } }
+          ],
+          "highlights": [
+            { "zh": "专用底盘，技术先进、性能可靠", "en": "Special-purpose chassis — advanced and reliable", "ru": "Специализированное шасси — надёжное и современное" },
+            { "zh": "软件优化设计，满足个性化需求", "en": "Software-optimized design for individual needs", "ru": "Оптимизация конструкции под индивидуальные задачи" },
+            { "zh": "液压举升，卸料高效", "en": "Hydraulic lifting for efficient discharge", "ru": "Гидравлический подъём для быстрой разгрузки" }
+          ]
+        },
+        {
+          "id": "tr-curtain",
+          "name": { "zh": "侧帘式半挂车", "en": "Curtain-Side Semi-Trailer", "ru": "Полуприцеп с боковым тентом" },
+          "tag": { "zh": "托盘化 / 高价值货物", "en": "Palletized / High-value cargo", "ru": "Паллеты / Ценные грузы" },
+          "cover": "assets/img/vehicles/curtain-1.jpg",
+          "gallery": ["assets/img/vehicles/curtain-1.jpg"],
+          "brief": { "zh": "帘布侧开结构，装卸高效，适合托盘化与高价值货物运输。", "en": "Curtain-side opening for efficient loading of palletized and high-value cargo.", "ru": "Боковой тент для быстрой погрузки паллет и ценных грузов." },
+          "specs": [
+            { "k": { "zh": "车辆尺寸", "en": "Dimensions", "ru": "Габариты" }, "v": { "zh": "13750/17500×2550×4000 mm", "en": "13750/17500×2550×4000 mm", "ru": "13750/17500×2550×4000 мм" } },
+            { "k": { "zh": "自重", "en": "Tare weight", "ru": "Снаряжённая масса" }, "v": { "zh": "7700/8200 kg", "en": "7700/8200 kg", "ru": "7700/8200 кг" } }
+          ],
+          "highlights": [
+            { "zh": "帘布快速开合，装卸效率高", "en": "Fast curtain opening for efficient loading", "ru": "Быстрое открытие тента для эффективной погрузки" },
+            { "zh": "自重 7700 kg 起，轻量化设计", "en": "Tare weight from 7700 kg with lightweight design", "ru": "Снаряжённая масса от 7700 кг" },
+            { "zh": "尺寸与结构可按货物定制", "en": "Size and structure customizable to cargo", "ru": "Размеры и конструкция под груз" }
+          ]
+        },
+        {
+          "id": "tr-midaxle",
+          "name": { "zh": "中置轴挂车", "en": "Centre-Axle Trailer", "ru": "Прицеп с центральной осью" },
+          "tag": { "zh": "轿运 / 快递物流", "en": "Car carrier / Express logistics", "ru": "Автовозы / Экспресс-логистика" },
+          "cover": "assets/img/vehicles/midaxle-2.jpg",
+          "gallery": ["assets/img/vehicles/midaxle-2.jpg"],
+          "brief": { "zh": "中置轴结构，轴荷分布合理，适配轿运、快递等运输场景。", "en": "Centre-axle structure with balanced axle load for car-carrier and express logistics.", "ru": "Центральная ось и равномерное распределение нагрузки для автовозов и экспресс-перевозок." },
+          "specs": [],
+          "highlights": [
+            { "zh": "中置轴设计，转弯半径小", "en": "Centre-axle design with a small turning radius", "ru": "Центральная ось — малый радиус поворота" },
+            { "zh": "轴荷分布均衡，行驶稳定", "en": "Balanced axle load for stable driving", "ru": "Равномерная нагрузка на оси — устойчивость" },
+            { "zh": "可与牵引车灵活组合", "en": "Flexible combination with tractor units", "ru": "Гибкое сочетание с тягачами" }
+          ]
+        },
+        {
+          "id": "tr-highlowbed",
+          "name": { "zh": "6轴高低板半挂车", "en": "6-Axle High-Low Bed Semi-Trailer", "ru": "6-осный полуприцеп с высоко-низкой платформой" },
+          "tag": { "zh": "工程机械 / 大件运输", "en": "Machinery / Heavy haul", "ru": "Техника / Негабарит" },
+          "cover": "assets/img/vehicles/highlowbed-1.jpg",
+          "gallery": ["assets/img/vehicles/highlowbed-1.jpg"],
+          "brief": { "zh": "高低板组合结构，6 轴承载，适合工程机械与大件运输。", "en": "High-low bed combination with 6 axles for machinery and heavy haulage.", "ru": "Комбинированная высоко-низкая платформа, 6 осей — для техники и негабарита." },
+          "specs": [
+            { "k": { "zh": "车辆尺寸", "en": "Dimensions", "ru": "Габариты" }, "v": { "zh": "15000×3000×1000 ±30 mm", "en": "15000×3000×1000 ±30 mm", "ru": "15000×3000×1000 ±30 мм" } },
+            { "k": { "zh": "后部货台长度", "en": "Rear deck length", "ru": "Длина задней платформы" }, "v": { "zh": "11500 mm", "en": "11500 mm", "ru": "11500 мм" } },
+            { "k": { "zh": "轴数", "en": "Axle count", "ru": "Число осей" }, "v": { "zh": "6", "en": "6", "ru": "6" } },
+            { "k": { "zh": "轮胎", "en": "Tyres", "ru": "Шины" }, "v": { "zh": "245/70R19.5", "en": "245/70R19.5", "ru": "245/70R19.5" } },
+            { "k": { "zh": "ABS", "en": "ABS", "ru": "ABS" }, "v": { "zh": "科密（两桥）", "en": "Kemi (2 axles)", "ru": "Kemi (2 оси)" } }
+          ],
+          "highlights": [
+            { "zh": "高低板组合，适配大型设备", "en": "High-low bed for large equipment", "ru": "Высоко-низкая платформа для крупной техники" },
+            { "zh": "6 轴设计，承载能力强", "en": "6-axle design for high load capacity", "ru": "6 осей — высокая грузоподъёмность" },
+            { "zh": "液压爬梯与扩展平台可选", "en": "Optional hydraulic ramps and extensions", "ru": "Опционально гидротрапы и расширения" }
+          ]
+        },
+        {
+          "id": "tr-special",
+          "name": { "zh": "各类特种专用车", "en": "Special Purpose Vehicles", "ru": "Специальные автомобили" },
+          "tag": { "zh": "随车起重 / 翼开启 / 自卸", "en": "Crane / Wing-open / Dump", "ru": "Кран / Боковые створки / Самосвал" },
+          "cover": "assets/media/about/prod-crane.jpg",
+          "gallery": ["assets/media/about/prod-crane.jpg"],
+          "brief": { "zh": "随车起重、翼开启、自卸等各类特种专用车，按工况定制。", "en": "Crane, wing-open, dump and other special vehicles, built to your operating conditions.", "ru": "Краны, боковые створки, самосвалы и другие спецавтомобили под ваши условия." },
+          "specs": [],
+          "highlights": [
+            { "zh": "按工况定制特种结构", "en": "Special structures tailored to operating conditions", "ru": "Спецконструкции под условия эксплуатации" },
+            { "zh": "标准化工艺与全流程质检", "en": "Standardized processes and full quality control", "ru": "Стандартизированные процессы и полный контроль качества" },
+            { "zh": "交付周期稳定", "en": "Stable delivery lead time", "ru": "Стабильные сроки поставки" }
+          ]
+        }
+      ],
+      "containerConfig": {
+        "title": { "zh": "集装箱半挂车配置", "en": "Container Semi-Trailer Configurations", "ru": "Конфигурации контейнерного полуприцепа" },
+        "lead": { "zh": "10.5–11.5 米集装箱运输半挂车标准配置与轻量化配置对照，其他载重可按需定制。", "en": "Standard and lightweight configurations for 10.5–11.5 m container semi-trailers; other payloads built to order.", "ru": "Стандартная и облегчённая комплектации контейнерных полуприцепов 10,5–11,5 м; другая грузоподъёмность — под заказ." },
+        "note": { "zh": "公告车型/品牌：千动力。以上为标准配置，ABS（科密）、工具箱、篷布架等为选配，最终以合同配置为准。", "en": "Announced model/brand: Qiandongli. Standard configurations above; ABS (Kemi), toolboxes and tarpaulin frames are optional. Contract configuration prevails.", "ru": "Заявленная модель/бренд: Qiandongli. Указаны стандартные комплектации; ABS (Kemi), ящики для инструмента и каркас тента — опционально. Приоритет — договорная комплектация." },
+        "columns": [
+          { "zh": "配置版本", "en": "Configuration", "ru": "Комплектация" },
+          { "zh": "标准配置（主销）", "en": "Standard (Best-seller)", "ru": "Стандарт (хит)" },
+          { "zh": "轻量化配置", "en": "Lightweight", "ru": "Облегчённый" }
+        ],
+        "rows": [
+          { "k": { "zh": "车型规格", "en": "Model size", "ru": "Типоразмер" }, "v": [
+            { "zh": "10.5–11.5 m 集装箱", "en": "10.5–11.5 m container", "ru": "Контейнер 10,5–11,5 м" },
+            { "zh": "10.5–11.5 m 集装箱", "en": "10.5–11.5 m container", "ru": "Контейнер 10,5–11,5 м" }
+          ] },
+          { "k": { "zh": "车轴", "en": "Axles", "ru": "Оси" }, "v": [
+            { "zh": "正阳 13 t", "en": "Zhengyang 13 t", "ru": "Zhengyang 13 т" },
+            { "zh": "富华 / 惠州 / 正阳 10 t", "en": "Fuwa / Huizhou / Zhengyang 10 t", "ru": "Fuwa / Huizhou / Zhengyang 10 т" }
+          ] },
+          { "k": { "zh": "轮胎", "en": "Tyres", "ru": "Шины" }, "v": [
+            { "zh": "赛轮 黑盾系列", "en": "Sailun Black Shield", "ru": "Sailun Black Shield" },
+            { "zh": "赛轮 黑盾系列", "en": "Sailun Black Shield", "ru": "Sailun Black Shield" }
+          ] },
+          { "k": { "zh": "钢板弹簧", "en": "Leaf spring", "ru": "Рессоры" }, "v": [
+            { "zh": "新势力 10片13mm / 4片22mm", "en": "Xinshili 10-leaf 13 mm / 4-leaf 22 mm", "ru": "Xinshili 10 листов 13 мм / 4 листа 22 мм" },
+            { "zh": "新势力 4片22mm", "en": "Xinshili 4-leaf 22 mm", "ru": "Xinshili 4 листа 22 мм" }
+          ] },
+          { "k": { "zh": "悬架", "en": "Suspension", "ru": "Подвеска" }, "v": [
+            { "zh": "250×6 mm", "en": "250×6 mm", "ru": "250×6 мм" },
+            { "zh": "270×4 mm", "en": "270×4 mm", "ru": "270×4 мм" }
+          ] },
+          { "k": { "zh": "纵梁", "en": "Girders", "ru": "Лонжероны" }, "v": [
+            { "zh": "6/6/8 mm", "en": "6/6/8 mm", "ru": "6/6/8 мм" },
+            { "zh": "5/4.5 + 6/7 mm", "en": "5/4.5 + 6/7 mm", "ru": "5/4,5 + 6/7 мм" }
+          ] },
+          { "k": { "zh": "贯穿梁", "en": "Cross members", "ru": "Поперечины" }, "v": [
+            { "zh": "8×8 cm 3 mm · 700 MPa", "en": "8×8 cm 3 mm · 700 MPa", "ru": "8×8 см 3 мм · 700 МПа" },
+            { "zh": "6×8 cm 2.5 mm · 1100–1500 MPa", "en": "6×8 cm 2.5 mm · 1100–1500 MPa", "ru": "6×8 см 2,5 мм · 1100–1500 МПа" }
+          ] },
+          { "k": { "zh": "底板", "en": "Floor", "ru": "Пол" }, "v": [
+            { "zh": "锌铁合金 / 不锈钢 1.8 mm", "en": "Zinc-iron alloy / stainless 1.8 mm", "ru": "Цинк-железный сплав / нерж. 1,8 мм" },
+            { "zh": "锌铁合金 / 不锈钢 1.4 mm", "en": "Zinc-iron alloy / stainless 1.4 mm", "ru": "Цинк-железный сплав / нерж. 1,4 мм" }
+          ] },
+          { "k": { "zh": "总重量", "en": "Total weight", "ru": "Общая масса" }, "v": [
+            { "zh": "6.5 t", "en": "6.5 t", "ru": "6,5 т" },
+            { "zh": "5.83 t", "en": "5.83 t", "ru": "5,83 т" }
+          ] }
+        ],
+        "customize": {
+          "label": { "zh": "定制范围", "en": "CUSTOMIZATION SCOPE", "ru": "ПАРАМЕТРЫ ПОД ЗАКАЗ" },
+          "title": { "zh": "可根据内部道路使用，定制各种载重车型", "en": "Custom payloads to suit your internal roads", "ru": "Любая грузоподъёмность под ваши внутренние дороги" },
+          "items": [
+            { "zh": "车门数量、开关方式、门中门", "en": "Number of doors, opening style and door-in-door", "ru": "Количество дверей, тип открывания и дверь-в-двери" },
+            { "zh": "车箱长度、高度、宽度", "en": "Box length, height and width", "ru": "Длина, высота и ширина кузова" },
+            { "zh": "载重", "en": "Payload", "ru": "Грузоподъёмность" },
+            { "zh": "底板：根据载物种类选择不同材质的底板", "en": "Floor: choose the material according to your cargo", "ru": "Пол: материал подбирается под тип груза" }
+          ]
+        }
+      }
+    },
+    "tractor": {
+      "models": [
+        {
+          "id": "tc-xg2-ev",
+          "name": {
+            "zh": "徐工漢風 XG2 6×4 纯电动牵引车",
+            "en": "XCMG XG2 6×4 Electric Tractor",
+            "ru": "Электрический тягач XCMG XG2 6×4"
+          },
+          "tag": {
+            "zh": "纯电动 / 港口倒短",
+            "en": "Electric / Port shuttle",
+            "ru": "Электро / Порт и короткие рейсы"
+          },
+          "cover": "assets/img/vehicles/tractor-xg2.jpg",
+          "gallery": [
+            "assets/img/vehicles/tractor-xg2.jpg",
+            "assets/img/vehicles/tractor-xg2-2.jpg",
+            "assets/img/vehicles/tractor-xg2-3.jpg"
+          ],
+          "brief": {
+            "zh": "422.87 kWh 电池、双枪 500A 快充，适合港口倒短与中距离运输，整车自重较同级降低 500 kg 以上。",
+            "en": "422.87 kWh battery with dual-gun 500A fast charging, suited to port shuttles and mid-haul; over 500 kg lighter than peers.",
+            "ru": "Батарея 422,87 кВт·ч и быстрая зарядка 500A двумя пистолетами для портовых и средних рейсов; на 500 кг легче аналогов."
+          },
+          "specs": [
+            {
+              "k": {
+                "zh": "驱动形式",
+                "en": "Drive type",
+                "ru": "Тип привода"
+              },
+              "v": {
+                "zh": "6×4",
+                "en": "6×4",
+                "ru": "6×4"
+              }
+            },
+            {
+              "k": {
+                "zh": "总质量",
+                "en": "GVW",
+                "ru": "Полная масса"
+              },
+              "v": {
+                "zh": "49000 kg",
+                "en": "49000 kg",
+                "ru": "49000 кг"
+              }
+            },
+            {
+              "k": {
+                "zh": "整备质量",
+                "en": "Curb weight",
+                "ru": "Снаряжённая масса"
+              },
+              "v": {
+                "zh": "10500/10700/10900 kg",
+                "en": "10500/10700/10900 kg",
+                "ru": "10500/10700/10900 кг"
+              }
+            },
+            {
+              "k": {
+                "zh": "额定/峰值功率",
+                "en": "Rated/peak power",
+                "ru": "Ном./пиковая мощность"
+              },
+              "v": {
+                "zh": "330/460 kW",
+                "en": "330/460 kW",
+                "ru": "330/460 кВт"
+              }
+            },
+            {
+              "k": {
+                "zh": "电池电量",
+                "en": "Battery",
+                "ru": "Батарея"
+              },
+              "v": {
+                "zh": "422.87 kWh",
+                "en": "422.87 kWh",
+                "ru": "422,87 кВт·ч"
+              }
+            },
+            {
+              "k": {
+                "zh": "最高车速",
+                "en": "Top speed",
+                "ru": "Макс. скорость"
+              },
+              "v": {
+                "zh": "89 km/h",
+                "en": "89 km/h",
+                "ru": "89 км/ч"
+              }
+            },
+            {
+              "k": {
+                "zh": "轴距",
+                "en": "Wheelbase",
+                "ru": "Колёсная база"
+              },
+              "v": {
+                "zh": "3800+1350 mm",
+                "en": "3800+1350 mm",
+                "ru": "3800+1350 мм"
+              }
+            },
+            {
+              "k": {
+                "zh": "外形尺寸",
+                "en": "Dimensions",
+                "ru": "Габариты"
+              },
+              "v": {
+                "zh": "7420×2550×3135/3750 mm",
+                "en": "7420×2550×3135/3750 mm",
+                "ru": "7420×2550×3135/3750 мм"
+              }
+            },
+            {
+              "k": {
+                "zh": "驾驶室",
+                "en": "Cab",
+                "ru": "Кабина"
+              },
+              "v": {
+                "zh": "E7LM",
+                "en": "E7LM",
+                "ru": "E7LM"
+              }
+            }
+          ],
+          "highlights": [
+            {
+              "zh": "双枪 500A 快充，45 分钟完成补能",
+              "en": "Dual 500A charging, 45-minute top-up",
+              "ru": "Зарядка 500A, 45 минут"
+            },
+            {
+              "zh": "双电机 + 多挡变速箱，峰值 460 kW",
+              "en": "Dual motors and multi-speed gearbox, 460 kW peak",
+              "ru": "Два двигателя и многоступенчатая КПП, 460 кВт"
+            },
+            {
+              "zh": "电池管理系统与 IP68 防护，适应低温与冲洗",
+              "en": "Battery management and IP68 protection for cold and washdown",
+              "ru": "BMS и защита IP68 для холода и мойки"
+            },
+            {
+              "zh": "轻量化设计，自重较同级降低 500 kg 以上",
+              "en": "Lightweight design, 500 kg+ lighter than peers",
+              "ru": "Лёгкая конструкция, на 500 кг легче аналогов"
+            }
+          ]
+        },
+        {
+          "id": "tc-yinghang",
+          "name": {
+            "zh": "青岛解放 鹰航 智享版 6×4 LNG 牵引车",
+            "en": "FAW Jiefang Yinghang Smart Edition 6×4 LNG Tractor",
+            "ru": "LNG-тягач FAW Jiefang Yinghang Smart Edition 6×4"
+          },
+          "tag": {
+            "zh": "LNG / 干线物流",
+            "en": "LNG / Trunk logistics",
+            "ru": "СПГ / Магистрали"
+          },
+          "cover": "assets/img/vehicles/tractor-yinghang-2.jpg",
+          "gallery": [
+            "assets/img/vehicles/tractor-yinghang-2.jpg",
+            "assets/img/vehicles/tractor-yinghang-3.jpg"
+          ],
+          "brief": {
+            "zh": "潍柴 15.69L 720 马力 LNG 发动机，法士特 16 挡 AMT，1500L 气罐，面向干线物流。",
+            "en": "Weichai 15.69L 720 hp LNG engine, Fast 16-speed AMT and 1500L tank for trunk logistics.",
+            "ru": "Газовый двигатель Weichai 15,69 л на 720 л.с., КПП Fast 16 AMT и бак 1500 л для магистралей."
+          },
+          "specs": [
+            {
+              "k": {
+                "zh": "驱动形式",
+                "en": "Drive type",
+                "ru": "Тип привода"
+              },
+              "v": {
+                "zh": "6×4",
+                "en": "6×4",
+                "ru": "6×4"
+              }
+            },
+            {
+              "k": {
+                "zh": "发动机",
+                "en": "Engine",
+                "ru": "Двигатель"
+              },
+              "v": {
+                "zh": "潍柴 WP16NG720E61",
+                "en": "Weichai WP16NG720E61",
+                "ru": "Weichai WP16NG720E61"
+              }
+            },
+            {
+              "k": {
+                "zh": "最大马力",
+                "en": "Max power",
+                "ru": "Макс. мощность"
+              },
+              "v": {
+                "zh": "720 hp",
+                "en": "720 hp",
+                "ru": "720 л.с."
+              }
+            },
+            {
+              "k": {
+                "zh": "最大功率",
+                "en": "Max output",
+                "ru": "Макс. выход"
+              },
+              "v": {
+                "zh": "529 kW",
+                "en": "529 kW",
+                "ru": "529 кВт"
+              }
+            },
+            {
+              "k": {
+                "zh": "排量",
+                "en": "Displacement",
+                "ru": "Объём"
+              },
+              "v": {
+                "zh": "15.69 L",
+                "en": "15.69 L",
+                "ru": "15,69 л"
+              }
+            },
+            {
+              "k": {
+                "zh": "变速箱",
+                "en": "Gearbox",
+                "ru": "КПП"
+              },
+              "v": {
+                "zh": "法士特 F16JZ32A（16 挡 AMT）",
+                "en": "Fast F16JZ32A (16-speed AMT)",
+                "ru": "Fast F16JZ32A (16-ступ. AMT)"
+              }
+            },
+            {
+              "k": {
+                "zh": "气罐容量",
+                "en": "LNG tank",
+                "ru": "Бак СПГ"
+              },
+              "v": {
+                "zh": "1500 L",
+                "en": "1500 L",
+                "ru": "1500 л"
+              }
+            },
+            {
+              "k": {
+                "zh": "整车重量",
+                "en": "Curb weight",
+                "ru": "Снаряжённая масса"
+              },
+              "v": {
+                "zh": "8805 kg",
+                "en": "8805 kg",
+                "ru": "8805 кг"
+              }
+            },
+            {
+              "k": {
+                "zh": "牵引总质量",
+                "en": "GCW",
+                "ru": "Полная масса автопоезда"
+              },
+              "v": {
+                "zh": "40000 kg",
+                "en": "40000 kg",
+                "ru": "40000 кг"
+              }
+            },
+            {
+              "k": {
+                "zh": "轴距",
+                "en": "Wheelbase",
+                "ru": "Колёсная база"
+              },
+              "v": {
+                "zh": "3800+1350 mm",
+                "en": "3800+1350 mm",
+                "ru": "3800+1350 мм"
+              }
+            },
+            {
+              "k": {
+                "zh": "车身尺寸",
+                "en": "Dimensions",
+                "ru": "Габариты"
+              },
+              "v": {
+                "zh": "7415×2550×3960 mm",
+                "en": "7415×2550×3960 mm",
+                "ru": "7415×2550×3960 мм"
+              }
+            },
+            {
+              "k": {
+                "zh": "排放标准",
+                "en": "Emission",
+                "ru": "Экостандарт"
+              },
+              "v": {
+                "zh": "国六",
+                "en": "China VI",
+                "ru": "China VI"
+              }
+            }
+          ],
+          "highlights": [
+            {
+              "zh": "潍柴 15.69L 720 马力 LNG 发动机",
+              "en": "Weichai 15.69L 720 hp LNG engine",
+              "ru": "Газовый Weichai 15,69 л, 720 л.с."
+            },
+            {
+              "zh": "法士特 16 挡 AMT，长途驾驶更省力",
+              "en": "Fast 16-speed AMT for easier long haul",
+              "ru": "КПП Fast 16 AMT для дальних рейсов"
+            },
+            {
+              "zh": "1500L 气罐，续航更长",
+              "en": "1500L tank for longer range",
+              "ru": "Бак 1500 л для большего запаса хода"
+            },
+            {
+              "zh": "鹰航平地板大排半高顶驾驶室，配 ACC、AEB 与 360° 全景",
+              "en": "Yinghang flat-floor high-roof cab with ACC, AEB and 360° view",
+              "ru": "Высокая кабина Yinghang с ровным полом, ACC, AEB и 360°"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

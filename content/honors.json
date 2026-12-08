@@ -1,0 +1,409 @@
+{
+  "updated": "2026-12-05",
+  "certs": [
+    {
+      "id": "3c",
+      "name": {
+        "zh": "强制性产品认证（3C）",
+        "en": "CCC Certification",
+        "ru": "Сертификация CCC"
+      },
+      "img": "assets/media/certs/wm/3c.jpg"
+    },
+    {
+      "id": "specialized",
+      "name": {
+        "zh": "专精特新中小企业",
+        "en": "Specialized & Innovative SME",
+        "ru": "Специализированное инновационное предприятие"
+      },
+      "img": "assets/media/certs/wm/specialized.jpg"
+    },
+    {
+      "id": "high-tech",
+      "name": {
+        "zh": "高新技术企业",
+        "en": "High-Tech Enterprise",
+        "ru": "Высокотехнологичное предприятие"
+      },
+      "img": "assets/media/certs/wm/high-tech.jpg"
+    },
+    {
+      "id": "quality-system",
+      "name": {
+        "zh": "质量管理体系认证",
+        "en": "Quality Management System Certification",
+        "ru": "Сертификация системы менеджмента качества"
+      },
+      "img": "assets/media/certs/wm/quality-system.jpg"
+    },
+    {
+      "id": "quality-benchmark",
+      "name": {
+        "zh": "质量标杆企业",
+        "en": "Quality Benchmark Enterprise",
+        "ru": "Эталонное предприятие по качеству"
+      },
+      "img": "assets/media/certs/wm/quality-benchmark.jpg"
+    },
+    {
+      "id": "gazelle",
+      "name": {
+        "zh": "瞪羚企业",
+        "en": "Gazelle Enterprise",
+        "ru": "Предприятие «Газель»"
+      },
+      "img": "assets/media/certs/wm/gazelle.jpg"
+    },
+    {
+      "id": "rd-institution",
+      "name": {
+        "zh": "陕西省工业企业研发机构",
+        "en": "Shaanxi Industrial R&D Institution",
+        "ru": "НИИ-подразделение промышленного предприятия Шэньси"
+      },
+      "img": "assets/media/certs/wm/rd-institution.jpg"
+    },
+    {
+      "id": "private-enterprise",
+      "name": {
+        "zh": "优秀民营企业",
+        "en": "Outstanding Private Enterprise",
+        "ru": "Лучшее частное предприятие"
+      },
+      "img": "assets/media/certs/wm/private-enterprise.jpg"
+    },
+    {
+      "id": "transformation",
+      "name": {
+        "zh": "民营经济转型升级示范企业",
+        "en": "Private Economy Transformation Demonstration Enterprise",
+        "ru": "Образцовое предприятие трансформации частной экономики"
+      },
+      "img": "assets/media/certs/wm/transformation.jpg"
+    },
+    {
+      "id": "innovation",
+      "name": {
+        "zh": "创新发展示范企业",
+        "en": "Innovation Development Demonstration Enterprise",
+        "ru": "Образцовое предприятие инновационного развития"
+      },
+      "img": "assets/media/certs/wm/innovation.jpg"
+    },
+    {
+      "id": "advanced",
+      "name": {
+        "zh": "先进单位",
+        "en": "Advanced Unit",
+        "ru": "Передовая организация"
+      },
+      "img": "assets/media/certs/wm/advanced.jpg"
+    },
+    {
+      "id": "quality-cert",
+      "name": {
+        "zh": "质量认证",
+        "en": "Quality Certification",
+        "ru": "Сертификация качества"
+      },
+      "img": "assets/media/certs/wm/quality-cert.jpg"
+    },
+    {
+      "id": "high-tech-new",
+      "name": {
+        "zh": "高新技术企业证书（新版）",
+        "en": "High-Tech Enterprise Certificate (New)",
+        "ru": "Сертификат высокотехнологичного предприятия (новый)"
+      },
+      "img": "assets/media/certs/wm/high-tech-new.jpg"
+    },
+    {
+      "id": "wmi",
+      "name": {
+        "zh": "世界制造厂识别代号证书",
+        "en": "World Manufacturer Identifier Certificate",
+        "ru": "Сертификат мирового идентификационного кода производителя"
+      },
+      "img": "assets/media/certs/wm/wmi.jpg"
+    },
+    {
+      "id": "enterprise-code",
+      "name": {
+        "zh": "企业名称代号证书",
+        "en": "Enterprise Name Code Certificate",
+        "ru": "Сертификат кода наименования предприятия"
+      },
+      "img": "assets/media/certs/wm/enterprise-code.jpg"
+    },
+    {
+      "id": "trademark",
+      "name": {
+        "zh": "赛骏通商标注册证",
+        "en": "Trademark Registration Certificate",
+        "ru": "Свидетельство о регистрации товарного знака"
+      },
+      "img": "assets/media/certs/wm/trademark.jpg"
+    },
+    {
+      "id": "quality-2024-zh",
+      "name": {
+        "zh": "2024 质量认证（中文）",
+        "en": "2024 Quality Certification (Chinese)",
+        "ru": "Сертификация качества 2024 (кит.)"
+      },
+      "img": "assets/media/certs/wm/quality-2024-zh.jpg"
+    },
+    {
+      "id": "quality-2024-en",
+      "name": {
+        "zh": "2024 质量认证（英文）",
+        "en": "2024 Quality Certification (English)",
+        "ru": "Сертификация качества 2024 (англ.)"
+      },
+      "img": "assets/media/certs/wm/quality-2024-en.jpg"
+    },
+    {
+      "id": "quality-2026",
+      "name": {
+        "zh": "2026 质量认证",
+        "en": "2026 Quality Certification",
+        "ru": "Сертификация качества 2026"
+      },
+      "img": "assets/media/certs/wm/quality-2026.jpg"
+    }
+  ],
+  "patents": [
+    {
+      "id": "p01",
+      "year": 2021,
+      "type": "utility",
+      "name": {
+        "zh": "中密度粉粒物料运输车",
+        "en": "Medium-density bulk powder transport trailer",
+        "ru": "Полуприцеп для сыпучих грузов средней плотности"
+      },
+      "pdf": "assets/media/docs/patents/p01.pdf"
+    },
+    {
+      "id": "p02",
+      "year": 2021,
+      "type": "utility",
+      "name": {
+        "zh": "双仓粉粒物料运输车",
+        "en": "Dual-compartment bulk powder trailer",
+        "ru": "Двухсекционный полуприцеп для сыпучих грузов"
+      },
+      "pdf": "assets/media/docs/patents/p02.pdf"
+    },
+    {
+      "id": "p03",
+      "year": 2021,
+      "type": "utility",
+      "name": {
+        "zh": "后翻自卸车半挂车",
+        "en": "Rear-tipping dump semi-trailer",
+        "ru": "Самосвальный полуприцеп с задней разгрузкой"
+      },
+      "pdf": "assets/media/docs/patents/p03.pdf"
+    },
+    {
+      "id": "p04",
+      "year": 2021,
+      "type": "utility",
+      "name": {
+        "zh": "集装箱式运输半挂车",
+        "en": "Container transport semi-trailer",
+        "ru": "Полуприцеп для перевозки контейнеров"
+      },
+      "pdf": "assets/media/docs/patents/p04.pdf"
+    },
+    {
+      "id": "p05",
+      "year": 2021,
+      "type": "utility",
+      "name": {
+        "zh": "一种仓栅式运输半挂车",
+        "en": "Stake semi-trailer",
+        "ru": "Бортовой полуприцеп со стойками"
+      },
+      "pdf": "assets/media/docs/patents/p05.pdf"
+    },
+    {
+      "id": "p06",
+      "year": 2021,
+      "type": "utility",
+      "name": {
+        "zh": "一种低平板自卸半挂车",
+        "en": "Low-bed dump semi-trailer",
+        "ru": "Низкорамный самосвальный полуприцеп"
+      },
+      "pdf": "assets/media/docs/patents/p06.pdf"
+    },
+    {
+      "id": "p07",
+      "year": 2021,
+      "type": "utility",
+      "name": {
+        "zh": "一种侧卸自卸半挂车",
+        "en": "Side-tipping dump semi-trailer",
+        "ru": "Самосвальный полуприцеп с боковой разгрузкой"
+      },
+      "pdf": "assets/media/docs/patents/p07.pdf"
+    },
+    {
+      "id": "p08",
+      "year": 2021,
+      "type": "utility",
+      "name": {
+        "zh": "一种多功能随车起重运输车",
+        "en": "Multi-function truck with crane",
+        "ru": "Многофункциональный грузовик с краном"
+      },
+      "pdf": "assets/media/docs/patents/p08.pdf"
+    },
+    {
+      "id": "p09",
+      "year": 2021,
+      "type": "utility",
+      "name": {
+        "zh": "一种翼开启半挂车",
+        "en": "Wing-opening semi-trailer",
+        "ru": "Полуприцеп с открывающимися бортами"
+      },
+      "pdf": "assets/media/docs/patents/p09.pdf"
+    },
+    {
+      "id": "p10",
+      "year": 2021,
+      "type": "utility",
+      "name": {
+        "zh": "一种随车起重运输车后翻转平台",
+        "en": "Rear tilting platform for crane truck",
+        "ru": "Задняя откидная платформа для кранового грузовика"
+      },
+      "pdf": "assets/media/docs/patents/p10.pdf"
+    },
+    {
+      "id": "p11",
+      "year": 2022,
+      "type": "utility",
+      "name": {
+        "zh": "带自卸功能的吊装货厢",
+        "en": "Lifting cargo box with dump function",
+        "ru": "Подъёмный кузов с самосвальной функцией"
+      },
+      "pdf": "assets/media/docs/patents/p11.pdf"
+    },
+    {
+      "id": "p12",
+      "year": 2023,
+      "type": "utility",
+      "name": {
+        "zh": "适用于集装箱运输半挂车的自卸货厢",
+        "en": "Dump body for container semi-trailer",
+        "ru": "Самосвальный кузов для контейнерного полуприцепа"
+      },
+      "pdf": "assets/media/docs/patents/p12.pdf"
+    },
+    {
+      "id": "p13",
+      "year": 2023,
+      "type": "utility",
+      "name": {
+        "zh": "集装箱运输半挂车自卸货厢",
+        "en": "Dump body for container semi-trailer",
+        "ru": "Самосвальный кузов для контейнерного полуприцепа"
+      },
+      "pdf": "assets/media/docs/patents/p13.pdf"
+    },
+    {
+      "id": "p14",
+      "year": 2024,
+      "type": "invention",
+      "name": {
+        "zh": "新能源挂车电驱动装置",
+        "en": "Electric drive device for new-energy trailer",
+        "ru": "Электропривод для полуприцепа на новых энергоносителях"
+      },
+      "pdf": "assets/media/docs/patents/p14.pdf"
+    },
+    {
+      "id": "p15",
+      "year": 2024,
+      "type": "invention",
+      "name": {
+        "zh": "集装箱电动起升卸货装置",
+        "en": "Electric lifting unloading device for containers",
+        "ru": "Электрическое подъёмно-разгрузочное устройство для контейнеров"
+      },
+      "pdf": "assets/media/docs/patents/p15.pdf"
+    },
+    {
+      "id": "p16",
+      "year": 2024,
+      "type": "invention",
+      "name": {
+        "zh": "集装箱自动化装卸卸货装置",
+        "en": "Automated container loading and unloading device",
+        "ru": "Автоматизированное погрузочно-разгрузочное устройство для контейнеров"
+      },
+      "pdf": "assets/media/docs/patents/p16.pdf"
+    },
+    {
+      "id": "p17",
+      "year": 2025,
+      "type": "invention",
+      "name": {
+        "zh": "专用车箱体生产用多点位冲压装置",
+        "en": "Multi-point stamping device for special vehicle bodies",
+        "ru": "Многоточечный штамповочный станок для кузовов спецтехники"
+      },
+      "pdf": "assets/media/docs/patents/p17.pdf"
+    },
+    {
+      "id": "p18",
+      "year": 2025,
+      "type": "invention",
+      "name": {
+        "zh": "专用车罐体生产用自动化焊接设备",
+        "en": "Automated welding equipment for tank bodies",
+        "ru": "Автоматическая сварочная установка для цистерн"
+      },
+      "pdf": "assets/media/docs/patents/p18.pdf"
+    },
+    {
+      "id": "p19",
+      "year": 2025,
+      "type": "invention",
+      "name": {
+        "zh": "具有多级缓冲功能的粉粒物料运输半挂车",
+        "en": "Bulk powder semi-trailer with multi-stage damping",
+        "ru": "Полуприцеп для сыпучих грузов с многоступенчатым демпфированием"
+      },
+      "pdf": "assets/media/docs/patents/p19.pdf"
+    },
+    {
+      "id": "p20",
+      "year": 2025,
+      "type": "invention",
+      "name": {
+        "zh": "自稳定的集装箱电动起升卸货装置",
+        "en": "Self-stabilizing electric container lifting device",
+        "ru": "Самостабилизирующееся электрическое подъёмное устройство для контейнеров"
+      },
+      "pdf": "assets/media/docs/patents/p20.pdf"
+    },
+    {
+      "id": "p21",
+      "year": 2025,
+      "type": "invention",
+      "name": {
+        "zh": "适合集装箱运输半挂车的自卸集装箱",
+        "en": "Self-dumping container for container semi-trailers",
+        "ru": "Самосвальный контейнер для контейнерных полуприцепов"
+      },
+      "pdf": "assets/media/docs/patents/p21.pdf"
+    }
+  ]
+}
