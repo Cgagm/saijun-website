@@ -60,7 +60,7 @@
       var cta = slide.querySelector('.btn-line');
       if (cta) {
         if (h.link) cta.setAttribute('href', h.link);
-        var label = cta.querySelector('span');
+        var label = cta.querySelector('span[data-i18n]') || cta.querySelector('span');
         var c = pickExact(h.cta);
         if (label && c) label.textContent = c;
       }
@@ -107,7 +107,7 @@
     renderContact();
   }
 
-  fetch('content/site.json', { cache: 'no-store' })
+  fetch('content/site.json?v=20261208a', { cache: 'no-store' })
     .then(function (res) {
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return res.json();

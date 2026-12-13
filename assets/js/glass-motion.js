@@ -32,7 +32,7 @@
   });
 
   /* ---------- 小字跳转：自动液态玻璃 ---------- */
-  var LINK_SELECTOR = '.btn-line, .biz-more, .md-more, .p-link, .md-more-row .bx-btn';
+  var LINK_SELECTOR = '.btn-line, .biz-more, .p-link, .md-more-row .bx-btn';
 
   function decorateLink(el) {
     if (el.classList.contains('gl-link')) return;

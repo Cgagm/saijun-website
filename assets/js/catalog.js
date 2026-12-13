@@ -145,6 +145,7 @@
   }
 
   /* ---------- 详情页 ---------- */
+  var SHOW_MODEL_VIDEO = false; // 车辆视频暂未上线，设为 true 即可恢复视频区
   function mediaHtml() {
     var videoPh = '<div class="mv-ph"><span class="mv-play"></span><span>' + esc(t('bizPage.videoPlaceholder')) + '</span></div>';
     return '<div class="mv-frame">' +
@@ -217,7 +218,7 @@
       '<p class="mv-lead">' + esc(pick(m.brief)) + '</p>' +
       '</div><div class="mv-index">' + ('0' + (idx + 1)).slice(-2) + '<span>/' + ('0' + cat.models.length).slice(-2) + '</span></div></div>' +
       '</div></section>' +
-      '<section class="mv-media-sec"><div class="wrap"><div class="mv-media">' + mediaHtml() + '</div></div></section>' +
+      (SHOW_MODEL_VIDEO ? '<section class="mv-media-sec"><div class="wrap"><div class="mv-media">' + mediaHtml() + '</div></div></section>' : '') +
       '<section class="mv-detail"><div class="wrap mv-grid">' +
       '<div><h2 class="mv-sub">' + esc(t('bizPage.gallery')) + '</h2><div class="mv-gallery">' + gallery + '</div></div>' +
       '<aside>' + specBlock + hlBlock + '</aside>' +

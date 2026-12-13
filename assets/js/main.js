@@ -135,7 +135,7 @@
     var target = parseFloat(el.getAttribute('data-target'));
     var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
     var plain = el.getAttribute('data-plain') === '1';
-    var dur = 1600;
+    var dur = 800;
     var start = null;
 
     if (plain) return; // 年份等不需要滚动
@@ -205,6 +205,8 @@
   }
   window.addEventListener('scroll', highlight, { passive: true });
   highlight();
+  window.addEventListener('scroll', checkStats, { passive: true });
+  setTimeout(checkStats, 1200);
 
   /* ---------- 视频弹层 ---------- */
   var videoModal = document.getElementById('videoModal');

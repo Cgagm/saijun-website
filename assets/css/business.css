@@ -515,13 +515,16 @@
   .md-brief{min-height:0;}
   .md-info{padding:20px;}
   .mv-hero{padding:calc(var(--header-h) + 54px) 0 34px;}
+  .mv-spec-row{flex-direction:column;gap:6px;}
+  .mv-spec-row span{white-space:nowrap;}
+  .mv-spec-row b{text-align:left;min-width:0;overflow-wrap:anywhere;}
   .mv-frame{min-height:300px;aspect-ratio:4/3;}
-  .mv-gallery{grid-template-columns:1fr 1fr;}
+  .mv-gallery{grid-template-columns:1fr;}
   .mv-detail{padding:52px 0 80px;}
   .bx-cta{padding-bottom:80px;}
   .bx-cta-inner{padding:32px 24px;}
-  .uc-media{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;aspect-ratio:auto;}
-  .uc-media .mv-shot:first-child{grid-column:1 / 3;grid-row:auto;aspect-ratio:16/9;}
+  .uc-media{grid-template-columns:1fr;grid-template-rows:auto;aspect-ratio:auto;}
+  .uc-media .mv-shot:first-child{grid-column:auto;grid-row:auto;aspect-ratio:16/9;}
   .uc-media .mv-shot{aspect-ratio:4/3;}
   .uc-checks{grid-template-columns:1fr;}
   .trade-cards{grid-template-columns:1fr;}
@@ -675,7 +678,7 @@
   .bx-export{grid-template-columns:1fr;gap:30px;padding:40px 36px;}
 }
 @media (max-width:700px){
-  .bx-model-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+  .bx-model-grid{grid-template-columns:1fr;gap:16px;}
   .bx-model-body{padding:14px 13px 18px;}
   .bx-model h3{font-size:15px;}
   .bx-model em{font-size:10px;letter-spacing:1.2px;}
@@ -684,6 +687,83 @@
   .bx-export-desc{font-size:13px;}
   .bx-export-grid{grid-template-columns:1fr;gap:12px;}
   .bx-export-grid .bx-model:last-child:nth-child(odd){width:100%;}
+}
+
+/* ---------- 二手车实拍图集 ---------- */
+.uc-media .mv-shot.has-photo > span:not(.pz-hint){
+  position:absolute;left:14px;bottom:12px;z-index:2;
+  font-size:11px;letter-spacing:2px;color:rgba(255,255,255,.92);
+  text-shadow:0 1px 8px rgba(0,0,0,.7);
+}
+.uc-media .mv-shot.has-photo::after{
+  background:linear-gradient(180deg,transparent 52%,rgba(0,0,0,.64));
+}
+
+/* ---------- 图片点击放大 ---------- */
+.md-visual.has-photo,
+.bx-model-shot,
+.mv-shot.has-photo{cursor:zoom-in;}
+.pz-hint{
+  position:absolute;right:10px;bottom:10px;z-index:5;width:34px;height:34px;
+  border-radius:50%;border:1px solid rgba(255,255,255,.42);
+  background:rgba(8,12,18,.52);pointer-events:none;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  box-shadow:0 4px 14px rgba(0,0,0,.35);
+  transition:opacity .3s,transform .3s;
+}
+.pz-hint::before{
+  content:"";position:absolute;left:9px;top:8px;width:9px;height:9px;
+  border:1.5px solid #fff;border-radius:50%;
+}
+.pz-hint::after{
+  content:"";position:absolute;left:19px;top:20px;width:8px;height:1.5px;
+  background:#fff;transform:rotate(45deg);transform-origin:left center;
+}
+@media (hover:hover){
+  .pz-hint{opacity:0;transform:translateY(4px);}
+  .md-visual.has-photo:hover .pz-hint,
+  .bx-model-shot:hover .pz-hint,
+  .mv-shot.has-photo:hover .pz-hint{opacity:1;transform:none;}
+}
+.pz-box{
+  position:fixed;inset:0;z-index:9999;padding:24px;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(4,6,9,.94);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+}
+.pz-box.on{opacity:1;visibility:visible;}
+.pz-figure{
+  position:relative;margin:0;display:flex;flex-direction:column;
+  align-items:center;gap:14px;max-width:96vw;max-height:92vh;
+  transform:scale(.96);transition:transform .25s var(--ease);
+}
+.pz-box.on .pz-figure{transform:none;}
+.pz-figure img{
+  display:block;max-width:96vw;max-height:82vh;width:auto;height:auto;
+  object-fit:contain;border:1px solid rgba(255,255,255,.16);
+  background:#0a0c10;box-shadow:0 30px 80px -30px rgba(0,0,0,.9);
+  user-select:none;-webkit-user-drag:none;
+}
+.pz-cap{
+  max-width:80vw;font-size:12px;letter-spacing:2px;line-height:1.6;
+  color:rgba(255,255,255,.72);text-align:center;
+}
+.pz-close{
+  position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;
+  width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.36);background:rgba(255,255,255,.06);
+  color:#fff;font-size:26px;line-height:1;cursor:pointer;z-index:2;
+  transition:background .3s,border-color .3s;
+}
+.pz-close:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6);}
+body.pz-lock{overflow:hidden;}
+@media (max-width:700px){
+  .pz-box{padding:10px;}
+  .pz-figure img{max-height:76vh;max-width:94vw;}
+  .pz-cap{font-size:11px;letter-spacing:1.4px;}
+  .pz-hint{width:30px;height:30px;right:8px;bottom:8px;}
+  .pz-hint::before{left:8px;top:7px;width:8px;height:8px;}
+  .pz-hint::after{left:17px;top:18px;width:7px;}
 }
 
 /* ---------- 全部车型：5 个展示位 + 更多车型 ---------- */
